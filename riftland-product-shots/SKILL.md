@@ -1,7 +1,7 @@
 ---
 name: riftland-product-shots
 description: "Studio-style product photography in batches through Marketing Studio formats, from a product link or photo. Use when: \"fotos de producto en lote\", \"packshots para mi tienda\", \"producto con modelo en 4 variantes\", \"catalog images from my link\". NOT for: one product image chosen by intent, such as in use, hands, banner or a restyle (use product-photoshoot); listing image sets for a marketplace (use marketplace-cards); a logo on merchandise (use product-mockup); garments on a person (use virtual-try-on)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Product shots

@@ -1,7 +1,7 @@
 ---
 name: riftland-photo-retouch
 description: "Fix a photo without design skills: erase objects or people, expand a photo to another format, put a subject on a new background or restore an old photo. Use when: \"borrá este objeto de la foto\", \"pasala a 9:16 para historias\", \"cambiá el fondo\", \"restaurá esta foto vieja\", \"remove the person behind me\". NOT for: a professional headshot from a selfie (use pro-headshot); a product shoot (use product-photoshoot); erasing something in a video (use video-cleanup); changing the light (use relight-and-angles)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Photo retouch

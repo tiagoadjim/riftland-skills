@@ -1,7 +1,7 @@
 ---
 name: riftland-workflows
 description: "Multi-step jobs across Riftland's tools: how to run a chain (price each spending step, carry ids from one step to the next, where the user decides, what to do when a step fails, one agreed total), a recipe per job, and what Riftland cannot chain today. Use when: \"de imagen a video\", \"un video más largo que un clip\", \"la misma persona en varias imágenes y un video\", \"turn this photo into a talking avatar\", \"product photo to ad\", \"add a voice-over and music to my clip\". NOT for: one image or one video from a plain request (use create); choosing a model (use models); how to word a prompt (use prompting); a short film with continuity (use storyboard-film)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Multi-step jobs
@@ -37,9 +37,9 @@ Call `guide` with `topic` `workflow:<id>` (or `for` set to what the user wants),
 9. Deliver the final links and one summary line: what was made, the credits of the whole chain and the balance.
 
 ## Limits: what Riftland cannot chain today
-- No tool extends a clip or exports its last frame as an image, so a longer video starts each clip from a still keyframe (only Riftland Cine continues from a previous take).
+- `generate_video` extends a clip only on a model whose `extend` is true (`extend_video`, with `duration` the seconds to add: one file, the clip followed by the new seconds), and only from its end. No tool exports a clip's last frame as an image, so a longer video that must pass through pictures the user chooses starts each clip from a still keyframe (only Riftland Cine continues from a previous take).
 - No tool puts a clip and a voice-over or a music file into one video; the recipe for voice and music says the honest paths.
-- No tool joins clips in one call, outside Cine.
+- No tool joins separate clips in one call, outside Cine (an extension joins only its own clip).
 - Nothing checks that a face or a product stays the same across steps: compare with `media_view`.
 - Studios do not hand results to each other: you carry the ids, and each studio keeps its own price rule.
 - A chain is not one transaction: if step 3 fails, steps 1 and 2 are already charged; only the failed job is refunded.

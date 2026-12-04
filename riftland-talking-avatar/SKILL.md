@@ -1,7 +1,7 @@
 ---
 name: riftland-talking-avatar
 description: "A photo or saved character that speaks a script or an audio file, with synced lips, through Riftland's talking-avatar engines. Use when: \"que esta foto hable\", \"un video mensaje con mi cara\", \"un presentador que lee este guion\", \"make this photo talk\", \"lip-sync to my audio\". NOT for: a creator ad with a product (use ugc-video-ad); making the character first from photos (use my-character); voice-over for a faceless video (use explainer-video); voice only (use voiceover-and-music)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Talking avatar
@@ -10,7 +10,7 @@ A photo or saved character that speaks a script (or an audio file) with lip-sync
 
 ## Inputs
 - Face: a saved character (`characters_list`, then `character_id`) or a photo (`image`: an upload or public URL). Best photo: one person facing the camera, face fully visible and well lit, mouth relaxed, head and shoulders in frame, nothing covering the face. Frame it the way the video should look (a vertical photo for a vertical video).
-- Speech: `script` (text to speech with `voice`) or `audio` (their own recording). Riftland has no voice cloning: to sound like the user, they upload a recording.
+- Speech: `script` (text to speech with `voice`) or `audio` (their own recording, or an MP3 made with `voice_generate`). To sound like the user: their cloned voice (`voice_manage` with `action` clone makes it once from a recording, with their consent; then pass its `el:…` id as `voice`), or a recording as `audio`.
 - Only animate the user or people who agreed.
 
 ## Voices (`voice`)
@@ -20,6 +20,8 @@ A photo or saved character that speaks a script (or an audio file) with lip-sync
 | English | `af_heart` (Heart, female), `af_bella` (Bella, female), `am_michael` (Michael, male) |
 | Portuguese | `Portuguese_SentimentalLady` (Ana, female) |
 | Multilingual | `Wise_Woman` (Grace, female), `Deep_Voice_Man` (Leo, male) |
+
+The voice studio's voices work too: any `el:…` id from `voices_list` (thousands of voices by language, accent, gender and use; the user's cloned or designed voice). They are read by the studio's default speech model; for another model or an acted delivery make the MP3 with `voice_generate` and pass it as `audio`.
 
 Default: the character's saved voice, else one matching the script language and the person.
 

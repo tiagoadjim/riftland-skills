@@ -1,7 +1,7 @@
 ---
 name: riftland-cinematic-shot
 description: "One cinematic video shot with a real camera package and look: keyframe first, then the take and an optional graded finish, through Riftland Cine. Use when: \"un plano cinematográfico\", \"b-roll con un dolly\", \"una escena de película con lente anamórfico\", \"cinematic shot with a crane move\", \"film look\". NOT for: a quick video from a plain request without camera control (use create); a multi-shot story (use storyboard-film); a full film with dialogue (use cinema-film); a music video (use music-video)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Cinematic shot

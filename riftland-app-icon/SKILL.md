@@ -1,7 +1,7 @@
 ---
 name: riftland-app-icon
 description: "An app icon, favicon, PWA icon set, apple-touch icon or Android adaptive icon, with the link tags and manifest wired into the project. Use when: \"el ícono de mi app\", \"un favicon para mi sitio\", \"íconos de PWA\", \"make an app icon\", \"apple-touch icon\". NOT for: a set of UI icons (use ui-icon-set); a logo as a vector (use logo-to-svg); a brand identity (use brand-kit)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # App icon and favicon set

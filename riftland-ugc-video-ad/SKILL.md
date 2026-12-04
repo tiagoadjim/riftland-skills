@@ -1,7 +1,7 @@
 ---
 name: riftland-ugc-video-ad
 description: "A vertical creator-style video ad in which an AI creator presents the user's product, with native audio, through Marketing Studio. Use when: \"anuncio UGC\", \"un video de un creador mostrando mi producto\", \"reseña en video para TikTok\", \"UGC ad for my product\", \"talking-head ad\". NOT for: static ad images (use static-ads-campaign); new hooks or CTAs on a video ad that exists (use ad-remix); a video made only from a product link (use product-link-video); a presenter reading a script with no product (use talking-avatar)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # UGC video ad

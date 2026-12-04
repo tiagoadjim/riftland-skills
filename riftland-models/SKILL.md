@@ -1,7 +1,7 @@
 ---
 name: riftland-models
 description: "Which model for what: how Riftland chooses an image or a video model, how to compare models, when to override the choice and when not to, how to read a model card, and a decision table by need that points to the family to open. Use when: \"¿qué modelo uso para esto?\", \"¿cuál es mejor para texto en una imagen?\", \"comparame dos modelos\", \"which model is best for…\", \"why did Riftland pick this model\", \"can I choose the model\". NOT for: making the image or the video itself (use create); how to word a prompt or fix a bad result (use prompting); a job of several steps (use workflows); the map of tools, credits and files (use riftland)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Which model for what
@@ -31,7 +31,7 @@ Every card has the same sections:
 - **Strengths** and **Watch out for**: plain statements, each marked with its evidence: [V] the maker's own claim, [I] an independent report, [R] what Riftland's catalog or pipeline enforces. Take [V] as a hint, [R] as a fact.
 - **How to prompt it**: order, length, exact words, edits, references, what to leave out, camera, sound. Follow it when you write a prompt yourself (skill `prompting`).
 - **Examples**: a request and the prompt form that works.
-- **Facts**: durations, resolutions, formats, reference slots, frames, audio and edit capability.
+- **Facts**: durations, resolutions, formats, reference slots (for a video: reference images, videos and audio files), frames, extend, drafts, audio and edit capability.
 - **In its family**: when to pick this model and when a sibling.
 A card that opens with a Preview or Deprecated status says so: prefer a current model for new work.
 

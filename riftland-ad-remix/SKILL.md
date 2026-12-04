@@ -1,7 +1,7 @@
 ---
 name: riftland-ad-remix
-description: "Variants of a video ad that already works: recreate it with the user's cast and product, or regenerate only its hook or its call to action, through Ad Multiplier. Use when: \"hacé variantes de este anuncio\", \"cambiá solo el hook\", \"un CTA nuevo para mi video\", \"remix this ad with my product\", \"3 hooks for the same ad\". NOT for: a new UGC ad from scratch (use ugc-video-ad); static ads (use static-ads-campaign); swapping a person in any other clip (use character-swap)."
-version: 1.0.0
+description: "Variants of a video ad that already works: recreate it with the user's cast and product, or regenerate only its hook or its call to action, through Ad Multiplier. Use when: \"hacé variantes de este anuncio\", \"cambiá solo el hook\", \"un CTA nuevo para mi video\", \"remix this ad with my product\", \"3 hooks for the same ad\". NOT for: a new UGC ad from scratch (use ugc-video-ad); a new piece that reuses a viral video's format with its own script (use viral-remake); static ads (use static-ads-campaign); swapping a person in any other clip (use character-swap)."
+version: 1.1.0
 ---
 
 # Ad remix (Ad Multiplier)

@@ -1,7 +1,7 @@
 ---
 name: riftland-hero-video-loop
 description: "A seamless looping background or hero video for a website or app, exported light with posters and wired in as a component. Use when: \"un video de fondo en loop\", \"un hero animado para mi landing\", \"un fondo vertical 9:16 para el celular\", \"seamless looping background\", \"background video for my site\". NOT for: a video driven by scroll (use scroll-video); still images for the page (use web-images); a promo video with a message (use app-promo-video)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Seamless background loop for a website or app

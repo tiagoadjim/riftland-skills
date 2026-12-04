@@ -1,7 +1,7 @@
 ---
 name: riftland-product-mockup
 description: "A logo, print or design shown on real products (t-shirts, mugs, bags, boxes, billboards), or a product photo placed on a clean or lifestyle background. Use when: \"mostrame mi logo en una taza\", \"mockup de remera\", \"mi diseño en un cartel\", \"put my logo on a t-shirt\", \"packaging mockup\". NOT for: photos of the product itself by intent (use product-photoshoot); garments on a person (use virtual-try-on); turning the logo into a vector (use logo-to-svg)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Product mockups

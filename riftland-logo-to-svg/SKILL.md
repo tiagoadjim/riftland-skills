@@ -1,7 +1,7 @@
 ---
 name: riftland-logo-to-svg
 description: "An SVG version of a logo, icon or flat illustration, a new vector logo from a description, or a transparent cut-out. Use when: \"pasame mi logo a SVG\", \"un logo vectorial nuevo\", \"sacale el fondo al logo\", \"vectorize my logo\", \"make an SVG icon\". NOT for: an icon set for a codebase (use ui-icon-set); app icons and favicons (use app-icon); a logo on merchandise (use product-mockup); the brand's palette and fonts (use brand-kit)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Logo to SVG

@@ -1,7 +1,7 @@
 ---
 name: riftland-my-character
 description: "A reusable character made from the user's own photos of a real person, saved once and reused in images, videos and talking clips, with the consent the product requires. Use when: \"quiero salir yo en mis imágenes\", \"guardame como personaje\", \"que mi cara salga igual siempre\", \"make a character from my photos\", \"train my face\". NOT for: an invented person or mascot described in words (use ai-influencer), keeping a product, place or object consistent (use consistent-elements), a photo that speaks (use talking-avatar), a professional headshot from a selfie (use pro-headshot)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # My character (from the user's own photos)

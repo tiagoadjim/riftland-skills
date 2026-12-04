@@ -1,7 +1,7 @@
 ---
 name: riftland-product-spin
 description: "A 360-degree product spin, an orbiting or dolly product shot with an exact camera path, or a consistent set of product angles, from a photo or a 3D model. Use when: \"un video giratorio del producto\", \"los 6 ángulos de e-commerce\", \"una órbita alrededor del producto\", \"360 product spin\", \"turntable video\". NOT for: only the 3D file (use 3d-model); product photos by intent (use product-photoshoot); a new camera angle of one existing photo (use relight-and-angles)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Product spin and consistent angles from 3D

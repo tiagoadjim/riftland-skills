@@ -1,7 +1,7 @@
 ---
 name: riftland-youtube-thumbnail
 description: "A YouTube thumbnail made from concepts: 3 to 5 distinct ideas first, then one image per chosen concept at 16:9 with the person's own photo and exact words, and surgical tweaks afterwards. Use when: \"miniatura para mi video\", \"thumbnail de YouTube\", \"portada del video con mi cara\", \"make a thumbnail for my video\", \"change the text on this thumbnail\". NOT for: a set of images that share a style for a feed (use social-carousel), a poster or a flyer with a layout (use create), an ad (use static-ads-campaign), a video (use cinematic-shot)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # YouTube thumbnail

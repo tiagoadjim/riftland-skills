@@ -1,7 +1,7 @@
 ---
 name: riftland-video-cleanup
 description: "Clean up a video: remove its background, erase an object, logo or person from a clip, or add matching sound to a silent clip. Use when: \"sacale el fondo a este video\", \"borrá la marca de agua\", \"agregale sonido a este clip\", \"remove the background of my video\", \"erase the logo from the clip\". NOT for: replacing a person in a clip with a character (use character-swap); a new video (use create); a still photo (use photo-retouch)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Video clean-up

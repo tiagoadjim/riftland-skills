@@ -1,7 +1,7 @@
 ---
 name: riftland-motion-code
 description: "Motion graphics you design and code yourself in a Riftland sandbox (HyperFrames: HTML and GSAP), checked with real frames and rendered to MP4; only the render is billed. Use when: \"diseñá vos el video con código\", \"animá este título escena por escena\", \"editá el código de mi video de Motion\", \"code the motion graphics yourself\", \"edit a Motion Studio video\". NOT for: letting Riftland's director animate from the brand kit with a prompt (use motion-graphics-promo); an explainer with narration (use explainer-video); AI footage (use create)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Motion graphics you code (Motion Studio sandbox)
@@ -24,7 +24,7 @@ You are the motion designer. Riftland gives you a HyperFrames project in a sandb
 - Scenes as sub-compositions: compositions/intro.html wraps its root in a template element (style and script inside the template), registers its own timeline with the same id, and index.html mounts it with a div that has data-composition-src, data-start and data-duration. Prefix ids and classes with the scene id.
 - Deterministic: no Date, timers or unseeded random driving visuals; a repeat of -1 only inside a finite duration.
 - No network: the sandbox is offline, so CDN scripts, web fonts, remote images and fetch fail. Put media in the project with `assets` and fonts with @font-face to local files (the brand kit's are already in brand/theme.css). Use the brand tokens: var(--bg), var(--fg), var(--brand), var(--accent), var(--font-display), var(--font-body).
-- Audio: narration with `motion_sandbox_voiceover` (free local voice; one WAV per scene with its duration and word timings for captions) or `generate_audio` for music and premium voices, copied in with `assets`. Place each file as <audio id class="clip" data-start data-duration data-track-index src> on its own track; data-volume (0–1) lowers music under the voice.
+- Audio: narration with `motion_sandbox_voiceover` (free local voice; one WAV per scene with its duration and word timings for captions) or `generate_audio` for music and premium voices (`voice_generate` for the voice studio's voices and the user's cloned voice, one MP3 per scene), copied in with `assets`. Place each file as <audio id class="clip" data-start data-duration data-track-index src> on its own track; data-volume (0–1) lowers music under the voice.
 - Media: video and audio elements need an id; no crossorigin attribute; don't time a video and its wrapper both.
 - Don't pair a CSS transform with a GSAP tween on the same property: set start states with gsap.set or fromTo, center with flex or inset.
 

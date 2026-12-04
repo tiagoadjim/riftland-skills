@@ -1,7 +1,7 @@
 ---
 name: riftland-relight-and-angles
 description: "Change the lighting of a photo or clip, see an image from another camera angle, get a shot sheet from one image, restore skin or upscale with new detail. Use when: \"cambiá la luz de esta foto\", \"mostrame este plano desde otro ángulo\", \"hora dorada\", \"relight this photo\", \"creative upscale\". NOT for: removing objects or changing a background (use photo-retouch); a product angle set from a 3D model (use product-spin); a brand-new image (use create)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Relight, camera angles and upscale

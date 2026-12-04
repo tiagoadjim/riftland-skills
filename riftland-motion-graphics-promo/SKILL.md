@@ -1,7 +1,7 @@
 ---
 name: riftland-motion-graphics-promo
 description: "A motion-graphics video built from the user's brand kit (titles, kinetic type, logo reveal, launch promo), rendered by Riftland Motion Studio, not AI footage. Use when: \"un video de lanzamiento con tipografía cinética\", \"animá mi logo\", \"un promo con mi marca y música\", \"motion graphics for my launch\", \"logo reveal\". NOT for: a narrated explainer (use explainer-video); motion code you write scene by scene (use motion-code); AI footage of a product (use product-link-video); an app walkthrough from screenshots (use app-promo-video)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Motion graphics promo (Motion Studio)

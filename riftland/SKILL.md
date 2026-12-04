@@ -1,7 +1,7 @@
 ---
 name: riftland
 description: "The map of Riftland's MCP: how its tools, credits, files and jobs fit together, and which skill to load for each request. Use when: \"¿qué puedo hacer con Riftland?\", \"¿cuántos créditos tengo?\", \"subí este archivo\", \"what is the status of my job\", \"which Riftland skill should I use\". NOT for: making an image or a video from a plain request (use create); brand product images by intent (use product-photoshoot); a workflow that has its own skill, which the routing table of this skill names."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Riftland MCP
@@ -23,7 +23,7 @@ Riftland (https://riftland.io) is an AI image and video platform. Its MCP server
 |---|---|---|
 | Any image or video from a plain request, and "change only X" on a result | `plan`, `create` | `create` |
 | Image with options only `generate_image` has (SVG, GIF, masks, a fixed seed), series with one look | `generate_image` | `social-carousel` |
-| Video with an exact camera move, start and end frames | `generate_video` | — |
+| Video with an exact camera move, start and end frames; a video that follows reference images, videos or audio (`reference_images`, `reference_videos`, `reference_audios`); extending a clip (`extend_video`); a cheap draft finished later (`draft`, `draft_of`) | `generate_video` (`models_explore` says which models take each) | — |
 | Films with continuity: script, cast with designed voices, storyboard, acted takes with lip sync, final cut scored to picture; a single pro shot with a real camera package; music videos | `cinema_project_create`, `cinema_plan`, `cinema_frames`, `cinema_voices`, `cinema_takes`, `cinema_cut`, `cinema_project_get` | `cinema-film`, `cinematic-shot`, `storyboard-film`, `music-video` |
 | Sharper or bigger image or video | `upscale_media` | — |
 | An invented character or influencer designed from a description | `avatar_generate`, `character_save` | `ai-influencer` |
@@ -37,6 +37,8 @@ Riftland (https://riftland.io) is an AI image and video platform. Its MCP server
 | Video from a product link or from app screenshots | `marketing_studio_generate` (tools) | `product-link-video`, `app-promo-video` |
 | Static ad campaigns, A/B variants, localization | `ads_studio_generate`, `ads_studio_variations`, `ads_studio_chat` | `static-ads-campaign` |
 | Variants of an existing video ad (new cast, hook or CTA) | `ad_multiplier` | `ad-remix` |
+| Remake a viral short as a new piece: same format, new presenter, product, script or language | `viralti_project_create`, `viralti_plan`, `viralti_produce` | `viral-remake` |
+| A playable 3D browser game from an idea, with its own cast of 3D characters: you design it, write its code on Riftland's kit and playtest it | `game_create`, `game_plan`, `game_kit`, `game_write`, `game_playtest`, `game_assets` | `game-on` |
 | Brand kit: palette, fonts, tone, products | `brand_create`, `brand_update`, `products_add` | `brand-kit` |
 | Motion graphics, launch promos, faceless narrated videos and explainers | `motion_studio_generate` | `motion-graphics-promo`, `explainer-video` |
 | Motion graphics you design and code yourself (HyperFrames: HTML + GSAP in a sandbox, frames to review, only the render is billed); editing a finished Motion video's code | `motion_catalog`, `motion_sandbox_create`, `motion_sandbox_write`, `motion_sandbox_check`, `motion_sandbox_render` | `motion-code` |
@@ -48,9 +50,23 @@ Riftland (https://riftland.io) is an AI image and video platform. Its MCP server
 | A logo on products (mockups), virtual try-on of garments | `edit_image` | `product-mockup`, `virtual-try-on` |
 | Remove a video's background, erase something from a clip, add sound to a clip | `edit_video` | `video-cleanup` |
 | Voice-over, music, sound effects | `generate_audio` | `voiceover-and-music` |
+| The voice studio: a catalog of thousands of voices, the user's cloned voice, dialogue between voices, voice changer, voice design | `voices_list`, `voice_generate`, `voice_manage` | `voiceover-and-music` |
 | The same person, place or object across many generations (@tags) | `element_save`, `elements_list` | `consistent-elements` |
 | Icon sets, illustrations, app icons and favicons for a codebase | `ui_assets_generate`, `ui_assets_files` | `ui-icon-set`, `app-icon` |
 | Web-ready media for a codebase: scroll-scrub videos, hero loops (also 9:16), responsive and OG images, app graphics, embeds | `web_video`, `web_images`, `web_kit_files`, `web_embed` | `scroll-video`, `hero-video-loop`, `web-images`, `placeholder-images`, `app-graphics`, `web-3d-model` |
+| A plain-language request and no idea which tool fits («un video para vender esto», «para Mercado Libre») | `skills_list`, `skill_get` | `copilot-router` |
+| A web page (product, store, brand, reviews, photos) as raw material for any piece | `products_add`, `brand_create`, `media_import_url` | `page-to-creative` |
+| A social-ready promo video of one product (reels, TikTok, stories), path and format chosen for the user | `marketing_studio_generate`, `plan`, `create` | `ecommerce-product-video` |
+| One post for a business's Instagram, TikTok or Facebook: image in format, caption and hashtags | `plan`, `create`, `edit_image` | `social-post` |
+| After a result: variants, another format, upscale, no background, animate it | `edit_image`, `upscale_media`, `remove_background`, `plan` | `result-followups` |
+| Prices in plain words, the cheapest option that works, low balance | `account_overview`, `quote`, `credit_history` | `credits-coach` |
+| A user who knows nothing about AI: no jargon, one question at a time | `plan`, `create` | `beginner-mode` |
+| Learning the Riftland app screen by screen (the Copilot's guided tour inside riftland.io) | `guide` | `guided-tour` |
+| A business's brand read in depth from its site or profile: colors by role, type, photo style, voice | `brand_create`, `brand_update`, `brand_get` | `brand-read` |
+| What works on each social network: formats, hooks, captions, hashtags, pillars | `plan`, `create` | `social-playbook` |
+| An honest audit of a social profile, ending in the next three pieces | `media_view`, `plan`, `create` | `profile-audit` |
+| Two to four weeks of posts, planned and produced in batches | `plan`, `create`, `jobs_wait` | `content-calendar` |
+| Research on the open web (competitors, references) with the Copilot's cursor | `media_import_url`, `media_view` | `web-research` |
 | Which model for what: how Riftland chooses, comparing models, a card per model | `models_explore`, `guide` | `models` |
 | Writing a prompt yourself (raw mode, studio fields), a guide per technique, fixing a bad result | `guide` | `prompting` |
 | A job of several steps: image to video, a longer video, a character series, a product ad, voice and music | `guide`, `plan`, `create` | `workflows` |
@@ -150,11 +166,27 @@ Errors come back as results with `isError: true` and a Spanish message. Fix and 
 - `web-3d-model` — Modelo 3D para tu web: Un producto u objeto en 3D (GLB) listo para tu web: visor interactivo con model-viewer o react-three-fiber, póster y snippet conectados.
 - `cinema-film` — Película con Riftland Cine: Guion, elenco con voces diseñadas, storyboard con continuidad, tomas actuadas con lipsync y ambiente, y el montaje final con música a la imagen, grade y subtítulos.
 - `music-video` — Videoclip: Tu canción como banda sonora: planos de performance e historia con el mismo artista, look audaz y montaje al ritmo.
+- `blender-to-tour` — Blender a recorrido: De una escena de Blender a un recorrido de cine por cada ambiente: cámaras por ambiente, GLB, unidades, guion y película.
 - `motion-code` — Motion graphics escritos por tu IA: Tu IA escribe la composición HyperFrames en un sandbox de Riftland, la revisa con cuadros reales y la renderiza a MP4: pagás solo el render.
 - `product-photoshoot` — Sesión de fotos de producto: Imágenes de un producto según lo que necesitás: catálogo, en uso, con manos, con modelo, pin vertical, banner, pack para anuncios o una versión nueva de una foto.
 - `marketplace-cards` — Imágenes para publicaciones de marketplace: La imagen principal sobre blanco puro, una tarjeta de beneficios y dos looks de apoyo para tu publicación en Mercado Libre, Amazon o tu tienda.
 - `youtube-thumbnail` — Miniaturas de YouTube: Primero te propongo de 3 a 5 conceptos distintos en una línea cada uno; después hago el que elijas, con tu cara y el texto exacto, y lo ajustamos sin rehacerlo.
 - `my-character` — Mi personaje (desde tus fotos): Guardá a una persona real (vos o alguien que lo permitió) como personaje desde sus fotos y reusalo en imágenes, videos y avatares que hablan.
+- `viral-remake` — Recrear un video viral (Viralti): Subí un short que funciona y recrealo con tu cara, tu producto o tu guion: mismo formato, contenido nuevo, con subtítulos y gráficos pegados a las palabras.
+- `game-on` — Crear un videojuego jugable (Game On): De una idea a un juego 3D que se juega desde un link: tu IA lo diseña, lo programa y lo prueba; Riftland genera sus personajes en 3D, el cielo, las texturas, los íconos, la música, los sonidos y los props.
+- `copilot-router` — Qué usar para cada pedido: Un pedido en palabras simples («un video para vender esto») va a la herramienta justa, con una pregunta como mucho y el formato por defecto.
+- `page-to-creative` — De una página a una pieza: Usá la página que tenés abierta (producto, marca, reseñas, fotos) como materia prima para cualquier imagen o video.
+- `ecommerce-product-video` — Video de producto para redes: Del producto que tenés en pantalla a un video listo para reels, TikTok o historias, con gancho, cierre y música.
+- `social-post` — Publicación para redes: Una publicación de Instagram, TikTok o Facebook para tu negocio: imagen en el formato justo, texto sugerido y hashtags, con tu marca.
+- `guided-tour` — Recorrido guiado por Riftland: Volti te muestra Riftland por dentro, paso a paso y a tu ritmo: dónde está cada estudio, qué tocar y, si querés, lo hace por vos.
+- `credits-coach` — Créditos sin vueltas: Qué cuesta cada cosa en palabras simples, el precio antes de gastar, la opción más barata que sirve y qué hacer si te quedan pocos créditos.
+- `beginner-mode` — Modo principiante: Para quien nunca usó IA: sin palabras técnicas, una pregunta por vez con la opción recomendada, y ejemplos concretos.
+- `result-followups` — Después del resultado: Lo que sigue a una entrega: variantes, la misma pieza en 9:16, mejor calidad, sin fondo, la imagen animada en video, o descargarla.
+- `brand-read` — Leer una marca a fondo: Del sitio o el perfil de un negocio a una ficha de marca que sirve para crear: colores con su rol, tipografías, estilo de foto, tono, público y qué no hacer.
+- `social-playbook` — Qué funciona en cada red: El oficio de las redes en una guía: formatos y zonas seguras por red, ganchos, estructura de captions, hashtags, pilares de contenido y errores comunes.
+- `profile-audit` — Auditoría de un perfil: Una mirada honesta a tu perfil de Instagram, TikTok u otra red: qué se entiende en tres segundos, qué funciona, qué falta y las tres piezas que harían la diferencia.
+- `content-calendar` — Calendario de contenido: Un plan de publicaciones para dos a cuatro semanas: pilares, formato de cada pieza, gancho y caption, y la producción en tandas con el precio antes de gastar.
+- `web-research` — Investigar en la web: Volti abre pestañas, busca, lee y saca fotos de lo que encuentra para volver con referencias reales: competidores, ideas, cómo comunica un rubro.
 - `models` — Qué modelo usar: Cómo elige Riftland el modelo, cómo comparar modelos, cuándo cambiar la elección y una tarjeta por modelo con para qué sirve, cuándo elegir otro y cómo pedirle.
 - `prompting` — Cómo pedir (prompts): Cuándo escribir vos el prompt y cuándo pasar las palabras del usuario, las reglas que valen para todos los modelos y una guía por técnica: texto, ediciones, referencias, video, cámara, sonido.
 - `workflows` — Trabajos de varios pasos: Cómo encadenar pasos con tus créditos: de imagen a video, un personaje en una serie, de foto de producto a anuncio, voz y música, un video largo; con sus límites dichos de entrada.

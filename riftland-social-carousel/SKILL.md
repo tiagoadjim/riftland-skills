@@ -1,7 +1,7 @@
 ---
 name: riftland-social-carousel
-description: "A coherent series of images with one style, character or product for a carousel, grid or lookbook, made with create. Use when: \"un carrusel de 5 imágenes\", \"una grilla coherente para Instagram\", \"un lookbook\", \"make a matching series of images\", \"a set of posters in one style\". NOT for: one product shown in several looks (use product-photoshoot); a YouTube thumbnail (use youtube-thumbnail); the same subject kept across images with no training (use consistent-elements); a single image (use create)."
-version: 1.0.0
+description: "A coherent series of images with one style, character or product for a carousel, grid or lookbook, made with create. Use when: \"un carrusel de 5 imágenes\", \"una grilla coherente para Instagram\", \"un lookbook\", \"make a matching series of images\", \"a set of posters in one style\". NOT for: one product shown in several looks (use product-photoshoot); a YouTube thumbnail (use youtube-thumbnail); the same subject kept across images with no training (use consistent-elements); a single post with caption and hashtags (use social-post); a single image (use create)."
+version: 1.1.0
 ---
 
 # Social image series
@@ -12,7 +12,7 @@ A set of images that clearly belong together — Instagram carousel, feed grid, 
 The theme and how many images (default 5). Infer the rest: the platform gives the format, their words give the style.
 
 ## Format
-Formats offered: 1:1, 3:4, 9:16, 16:9, 4:3 and 21:9 (no 4:5). Name the platform in the request ("para Instagram") and the plan picks the closest format and lists the change; pass `format` only when the user named one. For a 4:5 carousel expect 3:4 and keep key content away from the top and bottom ~6% so a 4:5 crop is safe. Stories are 9:16, YouTube thumbnails 16:9.
+Formats offered: 1:1, 4:5, 3:4, 9:16, 16:9, 4:3 and 21:9. Name the platform in the request ("carrusel para Instagram") and the plan picks the format: 4:5 for a feed post or carousel, 9:16 for stories; pass `format` only when the user named one. YouTube thumbnails 16:9.
 
 ## 1. Plan the series (show it in a few lines)
 - Frame list: one line per image telling the story: cover or hook, middle beats, closing or CTA.

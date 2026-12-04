@@ -1,7 +1,7 @@
 ---
 name: riftland-placeholder-images
 description: "Realistic placeholder images for an app under construction: avatars, product photos, covers and listings, exported with a typed file and wired into seed data. Use when: \"imágenes de relleno para mi demo\", \"fotos de productos falsos para el catálogo\", \"avatares para usuarios de prueba\", \"placeholder images for my app\", \"mock data photos\". NOT for: final production images (use web-images); real product photography (use product-photoshoot); an icon set (use ui-icon-set)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Placeholder and seed images for an app

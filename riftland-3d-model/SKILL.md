@@ -1,7 +1,7 @@
 ---
 name: riftland-3d-model
 description: "A 3D model (GLB, STL, OBJ) of a product, character or prop from a description or photos, picking the right Riftland 3D engine. Use when: \"un modelo 3D de este producto\", \"quiero imprimirlo en 3D\", \"un asset 3D para mi juego\", \"make a 3D model from these photos\", \"GLB of my product\". NOT for: a 3D viewer embedded in a site (use web-3d-model); a turntable or camera-path video (use product-spin); a render that is just an image (use create)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # 3D model

@@ -5,7 +5,7 @@ These skills teach an AI agent (Claude, Claude Code, Codex, Cursor and others) t
 
 ## What is here
 
-46 skills: 42 workflows, one per thing you may want to make; three guides (`riftland-models`, `riftland-prompting`, `riftland-workflows`) that teach what each model is for, how to ask it and how to run a job of several steps; and `riftland`, the guide that maps Riftland's tools, credits, files and jobs and says which skill to load for each request. Long material lives in a `references/` folder next to a skill and is read only when needed.
+62 skills: 58 workflows, one per thing you may want to make; three guides (`riftland-models`, `riftland-prompting`, `riftland-workflows`) that teach what each model is for, how to ask it and how to run a job of several steps; and `riftland`, the guide that maps Riftland's tools, credits, files and jobs and says which skill to load for each request. Long material lives in a `references/` folder next to a skill and is read only when needed.
 
 `riftland`: The map of Riftland's MCP: how its tools, credits, files and jobs fit together, and which skill to load for each request.
 
@@ -28,6 +28,7 @@ These skills teach an AI agent (Claude, Claude Code, Codex, Cursor and others) t
 ### UGC and creators
 
 - `riftland-ugc-video-ad`: A vertical creator-style video ad in which an AI creator presents the user's product, with native audio, through Marketing Studio.
+- `riftland-viral-remake`: Remake a short that already works (a TikTok, Reel, Short or ad) as a new piece: the same format and rhythm with another presenter, product, script or language, through Viralti.
 
 ### Ads and brand
 
@@ -44,6 +45,7 @@ These skills teach an AI agent (Claude, Claude Code, Codex, Cursor and others) t
 - `riftland-virtual-try-on`: Dress a person or model photo in one to three garments from product or flat-lay photos, keeping the person's face, pose and body.
 - `riftland-product-photoshoot`: Brand-quality images of one product, chosen by intent: clean catalog shot, in use, hands, on a model, vertical pin, wide banner, ad stills, a conceptual scene or a new version of an existing image.
 - `riftland-marketplace-cards`: A listing image set for a marketplace or store page: the main image on pure white, a benefits card with up to three callouts, and styled supporting looks, through Marketing Studio's marketplace format.
+- `riftland-ecommerce-product-video`: A social-ready promo video of one product, from its page or photo: picks the path (product only, a creator presenting it, or an animated product photo), the format (9:16 by default), the duration, the hook, the call to action and the music, with two questions at most and a quote before spending.
 
 ### Film and AI video
 
@@ -68,12 +70,35 @@ These skills teach an AI agent (Claude, Claude Code, Codex, Cursor and others) t
 
 ### Voice, music and sound
 
-- `riftland-voiceover-and-music`: Audio for a video or an ad: a voice-over read from a script, original music or a short sound effect.
+- `riftland-voiceover-and-music`: Audio for a video or an ad: a voice-over read from a script, original music or a short sound effect; and the voice studio: a catalog of thousands of voices, the user's own cloned voice, dialogue between voices, a voice changer and voice design.
 
 ### 3D and scenes
 
 - `riftland-3d-model`: A 3D model (GLB, STL, OBJ) of a product, character or prop from a description or photos, picking the right Riftland 3D engine.
 - `riftland-product-spin`: A 360-degree product spin, an orbiting or dolly product shot with an exact camera path, or a consistent set of product angles, from a photo or a 3D model.
+- `riftland-blender-to-tour`: Turn an interior or architecture scene open in Blender (through a Blender MCP) into a photoreal real-estate walkthrough film: one camera per room, a GLB export, the upload from Blender, the project, the units question, the storyboard and the film.
+
+### Social media and growth
+
+- `riftland-social-post`: One social media post for a business on Instagram, TikTok or Facebook: the image in the right format (4:5 feed by default, 1:1, 9:16), a suggested caption and hashtags, with the brand's look read from its site or profile.
+- `riftland-social-playbook`: The craft of social media content, per network: formats and safe zones for Instagram, TikTok, Facebook, LinkedIn, YouTube, Pinterest and X, hook patterns for the first second, caption structure, hashtags, content pillars, posting rhythm and the mistakes that sink a piece.
+- `riftland-content-calendar`: A content plan for two to four weeks for one business: three to five pillars, a balanced mix of formats, every piece with its hook, visual and caption, key dates, and production in batches with one price per batch approved before spending.
+- `riftland-profile-audit`: Audit a social profile (the user's own or a competitor's): what a new visitor understands in three seconds, bio and link, visual consistency, content mix and formats, what the best posts have in common, the gaps, and the three pieces worth making next, ready to produce.
+- `riftland-brand-read`: Read a business's brand from its website or social profile into a working brand sheet: colors by role, typefaces, photo style, layout habits, voice, audience, offer, and the don'ts, each backed by something seen on the page; then save it as a brand kit and use it in every piece.
+- `riftland-web-research`: Research on the open web with the Copilot's visible cursor: search, open the pages that matter in new tabs, read them, photograph what is visual, and come back with a short brief of real findings (competitors, references, how a category communicates) that feeds the piece. Without the Copilot it works from links and screenshots the user shares.
+
+### Copilot and guidance
+
+- `riftland-copilot-router`: Plain-language request to the right Riftland skill, tool or studio: an intent table of real phrasings, each with the skill to load, the one question worth asking and the default format.
+- `riftland-page-to-creative`: Use a web page (a product page, a store, a brand site, a profile) as raw material for any creative: read the product and the brand, pick the right photos, mine the reviews for hooks, and check the rights before using anything.
+- `riftland-guided-tour`: A guided tour of the Riftland app inside riftland.io, step by step with the Copilot's spotlight: the studio that fits the user's goal, what each control does, depth adapted to their level, and a do-it-for-me option. Without the Copilot it gives a short written walkthrough with links.
+- `riftland-beginner-mode`: How to talk to someone who knows nothing about AI: no jargon, no model names unless asked, one question at a time with a recommended option, concrete examples, and a vocabulary map from technical terms to everyday words.
+- `riftland-credits-coach`: Explain Riftland's credits simply: always price before spending, offer the cheapest option that still does the job, warn on a low balance, give the link to buy credits, and phrase every price the same way.
+- `riftland-result-followups`: What to offer and how to run it after a result is delivered: variants, the same piece in another format, a higher-quality version, the background removed, an image animated into a video, or the file to download or open in Riftland; each one priced again before it runs.
+
+### Games
+
+- `riftland-game-on`: Make a playable 3D browser game from an idea with Game On: the agent designs it, writes its code on Riftland's game kit, playtests it with a bot and publishes a link that runs on desktop and phones.
 
 ### Web and app development
 
@@ -143,7 +168,7 @@ License: not yet chosen; all rights reserved until a LICENSE file is added.
 
 ## En español
 
-[Riftland](https://riftland.io) crea imágenes, videos, audio y 3D con IA con tus propios créditos. Este repositorio reúne sus 46 skills para agentes de IA: recetas que dicen qué herramienta usar, qué preguntarte, cómo gastar y qué entregarte.
+[Riftland](https://riftland.io) crea imágenes, videos, audio y 3D con IA con tus propios créditos. Este repositorio reúne sus 62 skills para agentes de IA: recetas que dicen qué herramienta usar, qué preguntarte, cómo gastar y qué entregarte.
 
 - **Instalar:** `npx skills add tiagoadjim/riftland-skills`, o en Claude Code `/plugin marketplace add tiagoadjim/riftland-skills` y después `/plugin install riftland@riftland`.
 - **Conectar tu cuenta:** el servidor MCP es https://riftland.io/mcp; entrás con OAuth o con una API key de Cuenta → Conexiones. Nunca pegues una key en una skill ni en un prompt.

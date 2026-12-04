@@ -1,7 +1,7 @@
 ---
 name: riftland-voiceover-and-music
-description: "Audio for a video or an ad: a voice-over read from a script, original music or a short sound effect. Use when: \"una voz en off para mi video\", \"música de fondo sin letra\", \"un jingle para mi marca\", \"narrate this script\", \"a whoosh sound effect\". NOT for: a face that speaks with synced lips (use talking-avatar); a whole narrated video (use explainer-video); a film's score and dialogue (use cinema-film)."
-version: 1.0.0
+description: "Audio for a video or an ad: a voice-over read from a script, original music or a short sound effect; and the voice studio: a catalog of thousands of voices, the user's own cloned voice, dialogue between voices, a voice changer and voice design. Use when: \"una voz en off para mi video\", \"música de fondo sin letra\", \"un jingle para mi marca\", \"narrate this script\", \"a whoosh sound effect\", \"cloná mi voz\", \"una voz con acento argentino\", \"un diálogo entre dos voces\", \"cambiá la voz de este audio\". NOT for: a face that speaks with synced lips (use talking-avatar); a whole narrated video (use explainer-video); a film's score and dialogue (use cinema-film)."
+version: 1.1.0
 ---
 
 # Voice-over, music and sound effects
@@ -25,6 +25,17 @@ For a voice-over, the script and the language; for music, what it's for and the 
 ## Sound effects (`kind` sound_effect)
 `prompt` in English works best ("a cash register ring and the drawer opening"), or a `preset`: applause, cash, notification, whoosh, rain, laugh, door, pop. `duration` from 1 to 10 seconds. About 1 credit.
 
+## The voice studio (`voices_list`, `voice_generate`, `voice_manage`)
+Use it when the user asks for a specific accent or character, their own voice, several voices talking, or an acted delivery.
+- Find the voice: `voices_list` (free). Without filters it returns the user's own voices and the default ones; with `search` or filters (`language`, `accent` such as argentine or mexican, `gender`, `age`, `use_case`) it searches the public library. Each voice has an `el:…` id and an MP3 preview link: offer two or three and let the user listen.
+- Speech: `voice_generate` with `action` speech, `text`, `voice` and optionally `model`. `voices_list` returns the speech models with their price and limits: the default is the most expressive, the turbo and flash ones cost half, and one is the steadiest for long narration and cloned voices. With the expressive models, tags in brackets act the line: [whispers], [laughs], [sighs], [excited]. `stability`, `similarity`, `speed` and `language` are optional. Priced per character.
+- Dialogue: `action` dialogue with `lines` (each with its `voice` and `text`): one take where the voices answer each other.
+- Voice changer: `action` voice_changer with `audio` and the target `voice`: the recording's timing and emotion in another voice. Isolate: `action` isolate cleans noise and music from a recording. Both are priced per second.
+- Sound effects (`action` sound_effect, up to 30 s, `loop` for ambiences) and music (`action` music, 10 s to 5 min, priced per second).
+- The user's own voice: `voice_manage` with `action` clone, `name`, `samples` (1 to 3 recordings, 10 s to 5 min in total; one to two minutes of clean speech is ideal) and `consent` true. It is an instant clone, free, ONE per account, ready in seconds. Ask the user to confirm it is their voice or that they have the speaker's permission before you pass `consent`; never assume it. `action` list shows whether they already have one.
+- A voice that doesn't exist yet: `voice_generate` with `action` design and a `description` (age, gender, accent, tone) returns three previews; `voice_manage` with `action` save_design keeps one (up to three per account).
+- An `el:…` voice also works as `voice` in `generate_audio` (voiceover) and `talking_avatar`. Every MP3 is a library file: pass its id to `talking_avatar` (`audio`) for lip sync, or to `motion_sandbox_write` (`assets`) as a Motion Studio narration.
+
 ## Workflow
 1. Draft the script or the music brief with the user first; it's cheap to adjust text, not audio.
 2. `quote` with the same arguments and tell the user the credits.
@@ -33,6 +44,7 @@ For a voice-over, the script and the language; for music, what it's for and the 
 
 ## Gotchas
 - Voices read what they get: unusual names or brand words may need phonetic spelling.
+- Never clone a voice without the user's explicit confirmation, and never the voice of a public figure or of someone who didn't agree.
 - Music length is decided by the model (a jingle is short, a song is a few minutes); trim it in an editor if needed.
 - Don't imitate a real singer or a famous song, and don't promise exclusive rights the user hasn't checked.
 

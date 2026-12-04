@@ -1,7 +1,7 @@
 ---
 name: riftland-music-video
 description: "A music video for the user's song or beat: performance and story shots with a consistent artist, cut to the track, through Riftland Cine. Use when: \"un videoclip para mi canción\", \"un clip de mi tema\", \"un video para mi beat\", \"make a music video for my song\", \"lyric and performance shots\". NOT for: a film with dialogue (use cinema-film); a short with no music track (use storyboard-film); only a score (use voiceover-and-music)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Music video

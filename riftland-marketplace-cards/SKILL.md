@@ -1,7 +1,7 @@
 ---
 name: riftland-marketplace-cards
 description: "A listing image set for a marketplace or store page: the main image on pure white, a benefits card with up to three callouts, and styled supporting looks, through Marketing Studio's marketplace format. Use when: \"imagen principal para Mercado Libre\", \"fotos para mi publicación de Amazon\", \"el set completo de la ficha\", \"listing images for my product\", \"main image on white\". NOT for: in-use, hands, model or banner images (use product-photoshoot), ads with headlines and a call to action (use static-ads-campaign), a video of the product (use product-link-video)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Marketplace cards

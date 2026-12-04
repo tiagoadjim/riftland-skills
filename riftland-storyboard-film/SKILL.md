@@ -1,7 +1,7 @@
 ---
 name: riftland-storyboard-film
 description: "A quick short film of 4 to 6 shots in one pass: script, storyboard with a consistent character, takes and the cut with music, through Riftland Cine. Use when: \"un corto rápido\", \"un tráiler de 4 planos\", \"un microdrama con la misma protagonista\", \"quick short film\", \"storyboard and film in one go\". NOT for: one shot (use cinematic-shot); a film with dialogue, designed voices and a mastered cut (use cinema-film); a music video (use music-video)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Fast short film

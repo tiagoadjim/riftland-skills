@@ -1,7 +1,7 @@
 ---
 name: riftland-app-promo-video
 description: "A promo, launch or walkthrough video of an app, SaaS or website from screenshots, through Marketing Studio's app-video tool or Motion Studio. Use when: \"un video de mi app\", \"video de lanzamiento de mi SaaS con capturas\", \"promo video for my website\", \"app walkthrough video\". NOT for: a product on a store page (use product-link-video); motion graphics designed from the brand kit (use motion-graphics-promo); scroll videos coded into a site (use scroll-video)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # App or SaaS promo video

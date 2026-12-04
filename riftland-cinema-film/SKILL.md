@@ -1,7 +1,7 @@
 ---
 name: riftland-cinema-film
 description: "A real film made with AI: script, cast with designed voices, a storyboard checked for continuity, acted takes with lip sync, sound and a mastered cut, through Riftland Cine. Use when: \"un cortometraje con diálogos\", \"un tráiler de mi película\", \"un comercial con actores IA\", \"make a short film with dialogue\", \"a fashion film\". NOT for: a quick 4-shot short (use storyboard-film); a single shot (use cinematic-shot); a music video (use music-video); a talking presenter (use talking-avatar)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Film with Riftland Cine

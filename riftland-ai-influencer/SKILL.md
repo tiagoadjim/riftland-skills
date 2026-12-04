@@ -1,7 +1,7 @@
 ---
 name: riftland-ai-influencer
 description: "An invented consistent character, influencer or mascot designed from a description, saved and reused across photos, videos and ads. Use when: \"creá una influencer IA\", \"una mascota para mi marca\", \"un personaje virtual consistente\", \"design an AI influencer\", \"make a virtual model\". NOT for: a character made from photos of a real person (use my-character); keeping a product or place consistent (use consistent-elements); a photo that speaks (use talking-avatar)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # AI influencer

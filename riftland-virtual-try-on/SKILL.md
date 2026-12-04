@@ -1,7 +1,7 @@
 ---
 name: riftland-virtual-try-on
 description: "Dress a person or model photo in one to three garments from product or flat-lay photos, keeping the person's face, pose and body. Use when: \"probame esta ropa virtualmente\", \"vestí a la modelo con estas prendas\", \"un lookbook de mi tienda\", \"virtual try-on for my store\", \"outfit on a model\". NOT for: product photos with a model by intent (use product-photoshoot); a logo on garments (use product-mockup); a clothing change inside a video (use character-swap)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Virtual try-on

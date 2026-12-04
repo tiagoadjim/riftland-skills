@@ -1,7 +1,7 @@
 ---
 name: riftland-consistent-elements
 description: "Keep the same character, product, location or style identical across many images or videos without training, by saving it once as an element and mentioning its @tag. Use when: \"que mi mascota salga igual en toda la serie\", \"guardá este producto para usarlo siempre\", \"el mismo lugar en varias escenas\", \"keep this character consistent\", \"save it as an @tag\". NOT for: a real person from photos with a trained identity (use my-character); a new invented character (use ai-influencer); a series with one look and no recurring subject (use social-carousel)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Consistent elements with @tags

@@ -1,7 +1,7 @@
 ---
 name: riftland-web-3d-model
 description: "An interactive 3D model on a website: a viewer the visitor can rotate, with a poster image and the embed code wired into the codebase. Use when: \"un visor 3D de mi producto en la web\", \"que el cliente pueda girarlo\", \"un modelo 3D en mi landing\", \"interactive 3D product viewer\", \"AR-ready model\". NOT for: only the 3D file (use 3d-model); a spin video (use product-spin); a video that follows scroll (use scroll-video)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Interactive 3D model on a website

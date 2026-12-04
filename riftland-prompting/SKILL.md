@@ -1,7 +1,7 @@
 ---
 name: riftland-prompting
 description: "How to ask Riftland's models: when to write a prompt yourself and when to pass the user's words, the short rules that hold for every model, and one guide per technique (an image, text on an image, edits, references, consistency, video, camera moves, image to video, shots and timing, dialogue and sound, product photography, troubleshooting). Use when: \"escribí el prompt vos\", \"el texto salió mal escrito\", \"cómo le pido esto a un video\", \"how do I prompt this\", \"the hands look wrong\", \"the product changed in the result\", \"send this exact prompt\". NOT for: choosing a model (use models); a plain request that Riftland's director can word itself (use create); a job of several steps (use workflows)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # How to ask: prompts and techniques

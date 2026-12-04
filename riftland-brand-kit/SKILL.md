@@ -1,7 +1,7 @@
 ---
 name: riftland-brand-kit
 description: "The user's brand kit, set up and reviewed with evidence labels and their approval: palette, logo, type, tone, audience and products, so the studios that read it stay on-brand. Use when: \"armá mi brand kit\", \"leé mi web y sacá la marca\", \"revisá la paleta y la tipografía\", \"set up my brand\", \"update my brand colors\". NOT for: a campaign built on the brand (use static-ads-campaign); a logo as SVG (use logo-to-svg); a one-off image or video (use create)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Brand kit

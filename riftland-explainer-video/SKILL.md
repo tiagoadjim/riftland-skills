@@ -1,7 +1,7 @@
 ---
 name: riftland-explainer-video
 description: "A faceless narrated video with a script agreed first, voice-over, captions and music, built as motion graphics in Motion Studio. Use when: \"un video explicativo sin cara\", \"faceless video con voz en off\", \"un tutorial animado de 40 segundos\", \"explain this topic in a short video\", \"narrated video for Shorts\". NOT for: a presenter on camera (use talking-avatar); a launch promo with the brand's look (use motion-graphics-promo); a story with actors and dialogue (use cinema-film); only the audio (use voiceover-and-music)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Faceless explainer (Motion Studio)

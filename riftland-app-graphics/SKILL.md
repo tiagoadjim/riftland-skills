@@ -1,7 +1,7 @@
 ---
 name: riftland-app-graphics
 description: "The graphics around a web app's UI: empty states, onboarding, 404 and error pages, feature illustrations and share cards, as one consistent set wired into the repo. Use when: \"ilustraciones para mi dashboard\", \"estados vacíos y página 404\", \"gráficos de onboarding\", \"illustrations for my SaaS\", \"empty state art\". NOT for: icons only (use ui-icon-set); hero or social images (use web-images); a 3D viewer (use web-3d-model)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Graphics for apps and systems

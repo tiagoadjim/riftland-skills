@@ -1,7 +1,7 @@
 ---
 name: riftland-character-swap
 description: "Replace a person, object or outfit in an existing clip with the user's character, copy a clip's motion onto a character, or restyle a clip, through Riftland Studio with an approval step before the paid render. Use when: \"poné a mi personaje en este clip\", \"que haga el mismo baile\", \"cambiá la ropa del video\", \"swap the person in this video\", \"restyle my clip\". NOT for: a new video from scratch (use create); removing a background or an object (use video-cleanup); a character that does not exist yet (use my-character)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Character swap and clip edits (Studio)

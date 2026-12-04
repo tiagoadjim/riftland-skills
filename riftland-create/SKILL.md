@@ -1,7 +1,7 @@
 ---
 name: riftland-create
-description: "Default entry for any make-me-X request: plan (free, shows the plan and its price), then create within the budget the user agreed to; Riftland's director picks the model and format and writes the prompt. Use when: \"make me an image of…\", \"haceme una foto de…\", \"un reel para Instagram\", \"un póster\", \"cambiá solo el fondo\". NOT for: brand product images by intent (use product-photoshoot); YouTube thumbnails (use youtube-thumbnail); UGC or creator ads (use ugc-video-ad); ad campaigns (use static-ads-campaign); short films (use cinema-film); motion graphics (use motion-graphics-promo); a talking presenter (use talking-avatar)."
-version: 1.0.0
+description: "Default entry for any make-me-X request: plan (free, shows the plan and its price), then create within the budget the user agreed to; Riftland's director picks the model and format and writes the prompt. Use when: \"make me an image of…\", \"haceme una foto de…\", \"un reel para Instagram\", \"un póster\", \"cambiá solo el fondo\". NOT for: brand product images by intent (use product-photoshoot); YouTube thumbnails (use youtube-thumbnail); UGC or creator ads (use ugc-video-ad); ad campaigns (use static-ads-campaign); short films (use cinema-film); motion graphics (use motion-graphics-promo); a talking presenter (use talking-avatar); a business post with caption and hashtags (use social-post); a follow-up on a delivered result (use result-followups)."
+version: 1.1.0
 ---
 
 # Create an image or video

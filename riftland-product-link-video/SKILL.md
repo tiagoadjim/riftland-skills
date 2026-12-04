@@ -1,7 +1,7 @@
 ---
 name: riftland-product-link-video
-description: "A promotional video made from a product page link with minimal input, through Marketing Studio's product-link tool. Use when: \"hacé un video con este link\", \"video de producto desde mi página de Shopify\", \"make a promo video from this product URL\". NOT for: a creator presenting the product (use ugc-video-ad); product photos (use product-photoshoot); a video of an app or website (use app-promo-video)."
-version: 1.0.0
+description: "A promotional video made from a product page link with minimal input, through Marketing Studio's product-link tool. Use when: \"hacé un video con este link\", \"video de producto desde mi página de Shopify\", \"make a promo video from this product URL\". NOT for: a creator presenting the product (use ugc-video-ad); product photos (use product-photoshoot); a video of an app or website (use app-promo-video); a social video where the path, format, hook and call to action are chosen for the user (use ecommerce-product-video)."
+version: 1.1.0
 ---
 
 # Video from a product link
@@ -30,7 +30,7 @@ Turn a product page URL (Shopify, Tienda Nube, Amazon, Mercado Libre, any store)
 12 s: about 260 credits at 720p (115 at 480p). 15 s: about 320 at 720p. Over 15 s the engine switches to Seedance 2.5, about twice the price per second.
 
 ## Aspect ratio by platform
-TikTok, Reels and Shorts 9:16 · feed 1:1 or 3:4 · YouTube and web 16:9. Video has no 4:5.
+TikTok, Reels and Shorts 9:16 · feed 1:1 (images: 4:5) · YouTube and web 16:9. Video has no 4:5.
 
 ## Gotchas
 - Some marketplaces block reading the page: if the result looks generic, add the product by hand with real photos.

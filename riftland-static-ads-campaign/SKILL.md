@@ -1,7 +1,7 @@
 ---
 name: riftland-static-ads-campaign
 description: "A batch of on-brand static ad creatives with headline, text and call to action in 1:1, 4:5 and 9:16, through Ads Studio. Use when: \"una campaña de anuncios\", \"12 anuncios para Meta\", \"variantes A/B de anuncios\", \"static ads for my brand\", \"ad creatives from my website\". NOT for: product photos without text (use product-photoshoot); a video ad (use ugc-video-ad); variants of an existing video ad (use ad-remix); setting up the brand only (use brand-kit)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Static ads campaign

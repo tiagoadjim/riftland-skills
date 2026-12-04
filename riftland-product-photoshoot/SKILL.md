@@ -1,7 +1,7 @@
 ---
 name: riftland-product-photoshoot
 description: "Brand-quality images of one product, chosen by intent: clean catalog shot, in use, hands, on a model, vertical pin, wide banner, ad stills, a conceptual scene or a new version of an existing image. Use when: \"foto de catálogo\", \"fotos de mi producto para la tienda\", \"con modelo\", \"un banner para la web\", \"product photos for my brand\", \"restyle this product image\". NOT for: batches of studio formats picked by style (use product-shots), listing image sets for a marketplace (use marketplace-cards), a logo on merchandise (use product-mockup), garments on a person (use virtual-try-on), ads with headlines (use static-ads-campaign)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Product photoshoot
@@ -101,7 +101,7 @@ Show the images grouped by intent, each as its URL (`url`; `downloadUrl` to keep
 - Passing a model or a format "to be safe": the plan picks and says why; only the user's explicit choices go in.
 - Forgetting the photo: without it the product is imagined, not theirs.
 - Expecting the brand kit in `create` or in `product-with-model`: neither reads `brand_id`.
-- Asking for 4:5 outside `product-standalone`: the other formats and `create` have no 4:5.
+- Asking for 4:5 outside `product-standalone`: the other formats have no 4:5 (`create` does: the plan picks 4:5 for a feed post).
 - Regenerating from scratch for a small fix instead of using `change_of`.
 - Starting without the price.
 

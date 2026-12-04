@@ -1,7 +1,7 @@
 ---
 name: riftland-web-images
 description: "Production images for a website or app: heroes, Open Graph cards, thumbnails and covers, exported as responsive AVIF, WebP and JPEG with a typed images file. Use when: \"imágenes para mi landing\", \"la imagen de Open Graph de 1200x630\", \"portadas para el blog\", \"hero images for my site\", \"responsive images with srcset\". NOT for: placeholder images for seed data (use placeholder-images); the graphics around a dashboard (use app-graphics); a YouTube thumbnail (use youtube-thumbnail)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Responsive web images

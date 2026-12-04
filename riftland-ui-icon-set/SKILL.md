@@ -1,7 +1,7 @@
 ---
 name: riftland-ui-icon-set
 description: "A consistent icon or illustration set for an app or website, exported as transparent PNGs, WebP or SVG into the repo with a name-to-path map. Use when: \"un set de íconos para mi app\", \"íconos 3D de arcilla\", \"ilustraciones de estados vacíos\", \"icon set for my website\", \"stickers and badges\". NOT for: an app icon or favicon set (use app-icon); a single logo as SVG (use logo-to-svg); the graphics around a dashboard (use app-graphics)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # UI icon set for a codebase

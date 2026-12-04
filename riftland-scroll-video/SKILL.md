@@ -1,7 +1,7 @@
 ---
 name: riftland-scroll-video
 description: "A scroll-driven video for a website (Apple-style scrubbing hero), generated or reused and made scrub-ready, with a component wired into the repo. Use when: \"un hero que avance con el scroll\", \"un video que se mueve al scrollear\", \"scroll-scrubbing video for my landing\", \"3D object turning as I scroll\". NOT for: a looping background (use hero-video-loop); images for the site (use web-images); an interactive 3D model (use web-3d-model)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Scroll-scrub video for a website

@@ -1,7 +1,7 @@
 ---
 name: riftland-pro-headshot
 description: "A professional headshot from a casual selfie, keeping the same face, with a new backdrop and outfit. Use when: \"una foto profesional para LinkedIn\", \"foto de perfil para mi CV\", \"retrato corporativo desde mi selfie\", \"make my selfie a LinkedIn headshot\", \"corporate portrait\". NOT for: a reusable character of the person (use my-character); a stylized person for content (use ai-influencer); general photo fixes (use photo-retouch)."
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Professional headshot from a selfie
