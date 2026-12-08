@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "qwen-image", version acf1ebe9037f, checksum 3dbace65. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "qwen-image", version 6d9b47adcb8a, checksum 3dbace65. Do not edit. -->
 
 # Alibaba Qwen Image
 

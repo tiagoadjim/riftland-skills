@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "text-on-image", version acf1ebe9037f, checksum cd160a03. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "text-on-image", version 6d9b47adcb8a, checksum cd160a03. Do not edit. -->
 
 # Text on an image
 

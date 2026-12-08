@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "kling-4", version acf1ebe9037f, checksum 02e79bd9. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "kling-4", version 6d9b47adcb8a, checksum d43e478a. Do not edit. -->
 
 # Kling 4.0
 
@@ -61,11 +61,15 @@ A slow orbit around a white marble sculpture in a bright gallery, the camera cir
 
 ## Facts
 
-- Durations: 3, 5, 10, 15, 30 s
+- Durations: 3–30 s
 - Resolutions: 720p, 1080p
 - Aspect ratios: 16:9, 9:16, 1:1, 21:9
 - Start frame: optional
 - End frame: yes
+- Reference inputs: up to 10 images, 5 videos (named @Image1, @Video1 in the prompt; not with a start or end frame)
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: none
 - Camera move: sent as prompt text (there is no separate camera control)
 - Repeatable with a seed: no
@@ -78,4 +82,4 @@ A slow orbit around a white marble sculpture in a bright gallery, the camera cir
 
 The long-clip, fast-motion Kling without sound. Pick the dialogue sibling when people speak, and the earlier sibling for a simple clip with sound.
 
-Same family: Kling 3.0 Pro, Kling 2.6 Pro.
+Same family: Kling 3.0 Pro, Kling 4.0 Flash, Kling 2.6 Pro.

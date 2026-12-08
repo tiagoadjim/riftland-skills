@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "hailuo", version acf1ebe9037f, checksum b6d3e773. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "hailuo", version 6d9b47adcb8a, checksum b6d3e773. Do not edit. -->
 
 # MiniMax (Hailuo 2.3)
 

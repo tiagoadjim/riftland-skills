@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "krea-2", version acf1ebe9037f, checksum 10752342. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "krea-2", version 6d9b47adcb8a, checksum 475c5372. Do not edit. -->
 
 # Krea 2 Large
 
@@ -73,7 +73,7 @@ From the vendor's own guide:
 
 - Reference images: up to 8
 - Can change an existing image: no
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 21:9
 - Speed: normal
 - Repeatable with a seed: yes
 - Director tags (provisional): photoreal
@@ -82,4 +82,6 @@ From the vendor's own guide:
 
 ## In its family
 
-The only model here whose references work purely as a style guide. Pick it for a look and a mood; for edits or exact text pick another kind of model.
+The model here whose references work purely as a style guide. Pick it for a look and a mood; for edits pick the newer sibling, and for exact text another kind of model.
+
+Same family: Krea 3.

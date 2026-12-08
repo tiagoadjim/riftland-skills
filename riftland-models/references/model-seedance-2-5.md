@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "seedance-2.5", version acf1ebe9037f, checksum ec129c65. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "seedance-2.5", version 6d9b47adcb8a, checksum b7084949. Do not edit. -->
 
 # Seedance 2.5
 
@@ -15,7 +15,7 @@ The newest Seedance: long single takes with timed shot blocks and native sound.
 ## Pick something else when
 
 - Complex, fast physical action with interacting subjects: the maker lists it as still weak, so pick a model known for motion.
-- Quick drafts: pick a fast model.
+- Many quick tests of a prompt: pick a fast model (this model's own draft is for a take you mean to finish in full quality).
 
 ## Strengths
 
@@ -32,6 +32,7 @@ Evidence marks: [V] the vendor's own claim; [I] an independent report; [R] what 
 
 - **Order:** Subject, action, scene, lighting and colour, camera, style, quality, then constraints.
 - **Length:** Medium: a sentence or two for each part of the order that matters, and nothing more.
+- **References:** Name each reference input by its tag, in the order you attached them (@Image1, @Image2, @Video1, @Audio1), and say what each one is for: the person or product to keep, the motion or camera to follow, the voice or music.
 - **Leaving things out:** Riftland sends no separate exclusion field for this model. Write constraints as plain sentences at the end of the prompt: keep it subtitle-free, do not generate a watermark.
 - **Camera:** One camera move per shot, written first inside the shot. If you pick a camera move in Riftland, leave the camera out of the prompt.
 - **Several shots:** Write shot blocks with a time range in square brackets for each: Shot 1 [start-end], then the camera move, the action, the position and the audio. Keep one camera move per shot.
@@ -68,21 +69,27 @@ From the vendor's own guide:
 
 ## Facts
 
-- Durations: 4, 5, 8, 10, 12, 15 s
+- Durations: 4–30 s
 - Resolutions: 480p, 720p, 1080p
 - Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
 - Start frame: optional
 - End frame: yes
+- Reference inputs: up to 30 images, 10 videos, 10 audio files (named @Image1, @Video1, @Audio1 in the prompt; not with a start or end frame)
+- Extend a clip: yes (the duration is the seconds to add; the result is the clip followed by the new seconds)
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: yes
+- Real people: a reference image or video that shows a real person needs the user's consent.
 - Sound: optional (it can be switched off)
 - Camera move: not offered for this model (describe the move in the prompt)
 - Repeatable with a seed: no
 - Director tags (provisional): cinematic, multishot, identity, i2v
 - Recommended pick for: Cinematic shot, Product video, Animate image
 - An end frame needs a start frame: without one the request is refused (nothing is charged).
-- A start or end frame that shows a real person is not accepted: the clip is not made (nothing stays charged) and the message points to another model.
+- A start or end frame that shows a person is sent as a reference image instead, and the clip still opens on it: a picture made in Riftland goes as is, a photo the user brought needs their permission of the person shown.
+- A clip to extend that shows a real person is not accepted, whatever the user agreed: the extension is not made (nothing stays charged).
 
 ## In its family
 
 The long-take Seedance. Pick the earlier siblings for short, gentle clips, and the fast sibling for rehearsals.
 
-Same family: Seedance 2.0, Seedance 2.0 Fast.
+Same family: Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini, Seedance 1.0 Pro, Seedance 1.0 Pro Fast.

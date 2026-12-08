@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "character-series", version acf1ebe9037f, checksum 9c3c6e27. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "character-series", version 6d9b47adcb8a, checksum 9c3c6e27. Do not edit. -->
 
 # A character, then a consistent series
 

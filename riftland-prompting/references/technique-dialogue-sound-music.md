@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "dialogue-sound-music", version acf1ebe9037f, checksum 3133ac8f. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "dialogue-sound-music", version 6d9b47adcb8a, checksum 13e5a99c. Do not edit. -->
 
 # Dialogue, sound and music
 
@@ -21,7 +21,7 @@ Applies to: video.
    - Applies to the families: FLUX Video.
    - Why: The FLUX Video vendor says a visible speaker gets lip sync, off-screen speech needs a voiceover cue, and a quoted line with no visible speaker may be drawn as text. It also calls attribution with several speakers review-heavy, so keep to one or two speakers per shot and label each.
 6. Sound is a switch, and it is a model property. `audio` on `generate_video` turns native audio on (it is off unless you ask, or the director decides), and sound costs more. Some video models make no sound at all and some always make it with no switch: check the model's facts (nativeAudio, audioAlwaysOn) in models_explore before you plan a spoken scene.
-7. When the model has no sound, or you want a voice you choose, make the audio separately: `generate_audio` makes a voice-over from a script (voice and quality are options), music from a description (instrumental by default, or with your lyrics) and a short sound effect, each as an MP3. `edit_video` with the action add_sound adds synced sound effects to a silent clip. `talking_avatar` makes a speaking portrait from a script or from an audio file.
+7. When the model has no sound, or you want a voice you choose, make the audio separately: `generate_audio` makes a voice-over from a script (voice and quality are options), music from a description (instrumental by default, or with your lyrics) and a short sound effect, each as an MP3. `edit_video` with the action add_sound adds synced sound effects to a silent clip, and with swap_voice re-speaks the voice of a clip that already talks in a realistic voice or the user's cloned voice (same words and timing, so the lips stay in sync; music and ambience are kept). `talking_avatar` makes a speaking portrait from a script or from an audio file. For a voice from the voice studio (a catalog by language and accent in `voices_list`, the user's cloned voice, a dialogue between voices, a voice changer) use `voice_generate`; its MP3 goes into `talking_avatar` as the audio.
 8. Write a music request like a brief: genre, mood, instruments and what it is for (background for a product ad, calm, no vocals).
 9. Look and listen before accepting. media_view shows a clip as a contact sheet and an audio file as its waveform with a player; check that the lips match the speech and that no sound is missing.
 

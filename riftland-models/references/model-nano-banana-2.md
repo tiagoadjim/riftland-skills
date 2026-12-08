@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "nano-banana-2", version acf1ebe9037f, checksum c509f1ae. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "nano-banana-2", version 6d9b47adcb8a, checksum 124249ca. Do not edit. -->
 
 # Nano Banana 2
 
@@ -80,7 +80,7 @@ From the vendor's own guide:
 
 - Reference images: up to 8
 - Can change an existing image: yes
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: fast
 - Repeatable with a seed: yes
 - Director tags (provisional): typography, edit

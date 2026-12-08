@@ -1,6 +1,6 @@
 ---
 name: riftland-social-carousel
-description: "A coherent series of images with one style, character or product for a carousel, grid or lookbook, made with create. Use when: \"un carrusel de 5 imágenes\", \"una grilla coherente para Instagram\", \"un lookbook\", \"make a matching series of images\", \"a set of posters in one style\". NOT for: one product shown in several looks (use product-photoshoot); a YouTube thumbnail (use youtube-thumbnail); the same subject kept across images with no training (use consistent-elements); a single image (use create)."
+description: "A coherent series of images with one style, character or product for a carousel, grid or lookbook, made with create. Use when: \"un carrusel de 5 imágenes\", \"una grilla coherente para Instagram\", \"un lookbook\", \"make a matching series of images\", \"a set of posters in one style\". NOT for: one product shown in several looks (use product-photoshoot); a YouTube thumbnail (use youtube-thumbnail); the same subject kept across images with no training (use consistent-elements); a single post with caption and hashtags (use social-post); a single image (use create)."
 version: 1.0.0
 ---
 
@@ -12,7 +12,7 @@ A set of images that clearly belong together — Instagram carousel, feed grid, 
 The theme and how many images (default 5). Infer the rest: the platform gives the format, their words give the style.
 
 ## Format
-Formats offered: 1:1, 3:4, 9:16, 16:9, 4:3 and 21:9 (no 4:5). Name the platform in the request ("para Instagram") and the plan picks the closest format and lists the change; pass `format` only when the user named one. For a 4:5 carousel expect 3:4 and keep key content away from the top and bottom ~6% so a 4:5 crop is safe. Stories are 9:16, YouTube thumbnails 16:9.
+Formats offered: 1:1, 4:5, 3:4, 9:16, 16:9, 4:3 and 21:9. Name the platform in the request ("carrusel para Instagram") and the plan picks the format: 4:5 for a feed post or carousel, 9:16 for stories; pass `format` only when the user named one. YouTube thumbnails 16:9.
 
 ## 1. Plan the series (show it in a few lines)
 - Frame list: one line per image telling the story: cover or hook, middle beats, closing or CTA.
@@ -49,7 +49,7 @@ Free to read, no credits. Open only what this request needs: call `guide` with `
 - Questions: ask only what you can't infer, at most 4, as labeled options, and skip what the conversation already answers. Default the rest and say your defaults in one line.
 - Riftland results: reuse them by id (`ast_…`, or the job id `job_…` / `job_…#2`) in any file field, and look at them with `media_view` (image, video frames, audio waveform). Never download a result to look at it or to upload it again.
 - User files: pass public https file URLs as they are. Attached in Claude: `media_upload` (`filename`), then run its `curl` on `/mnt/user-data/uploads/<name>` in your sandbox. With a shell, the same on the local file. No sandbox, no network or a failed PUT: `media_upload_widget` (the user drops the files in the chat and you get the ids in their next message); in clients without MCP Apps, the `browser_upload_url` of `media_upload`.
-- Words: for an image or a video, pass the user's own words to `plan` / `create` (skill `create`): Riftland's director writes the prompt and picks the model. In the studios Riftland runs no LLM over MCP: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
+- Words: for an image or a video you write the prompt and pick the model from the shortlist (`models_explore` `list`), then call `generate_image` / `generate_video` (skill `create`): the prompt reaches the model as you wrote it. In the studios Riftland runs no LLM over MCP either: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
 - Spending, images and videos (`create`, `generate_image`, `generate_video`): always send a `max_credits` the user agreed to in this conversation; a price above it spends nothing. No `quote` needed.
 - Spending, studios and every other paid tool: `quote` with the same tool and arguments before running it, and tell the user the credits. Get a yes above 100 credits unless they already approved that spend. Not enough credits: don't run it; share the buy link and offer a cheaper option.
 - Waiting: `jobs_wait` with every job id (`timeout_seconds` up to 55). Call it again while any job is queued or running, with a short progress note every few calls. If you can't keep waiting, share the `appUrl` and resume later with `jobs_get`.

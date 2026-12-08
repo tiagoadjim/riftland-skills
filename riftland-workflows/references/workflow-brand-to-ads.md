@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "brand-to-ads", version acf1ebe9037f, checksum 4a6b60c9. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "brand-to-ads", version 6d9b47adcb8a, checksum 4a6b60c9. Do not edit. -->
 
 # Brand kit to on-brand static ads
 

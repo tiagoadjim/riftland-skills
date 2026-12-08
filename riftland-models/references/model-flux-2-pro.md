@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "flux-2-pro", version acf1ebe9037f, checksum d993745e. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "flux-2-pro", version 6d9b47adcb8a, checksum 1985306c. Do not edit. -->
 
 # FLUX.2 Pro
 
@@ -80,7 +80,7 @@ From the vendor's own guide:
 
 - Reference images: up to 8
 - Can change an existing image: yes
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: fast
 - Repeatable with a seed: yes
 - Director tags (provisional): cinematic, edit
@@ -90,4 +90,4 @@ From the vendor's own guide:
 
 The quick FLUX.2: pick it for exact colours, short text and fast rounds. Pick the top-quality sibling for the final version, and the newest sibling for complex prompts and whole-image edits.
 
-Same family: FLUX 3 Image, FLUX.2 Max.
+Same family: FLUX 3.1 Image, FLUX 3 Image, FLUX 3 Image Klein, FLUX.2 Max.

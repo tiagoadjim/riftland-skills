@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "flux-lora", version acf1ebe9037f, checksum 9942b1fe. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "flux-lora", version 6d9b47adcb8a, checksum 9942b1fe. Do not edit. -->
 
 # Riftland
 

@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "wan-2.6", version acf1ebe9037f, checksum 0e883150. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "wan-2.6", version 6d9b47adcb8a, checksum bbfe4e0c. Do not edit. -->
 
 # Wan 2.6
 
@@ -70,6 +70,10 @@ From the vendor's own guide:
 - Aspect ratios: 16:9, 9:16, 1:1, 4:3, 3:4
 - Start frame: optional
 - End frame: no
+- Reference inputs: none
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: none
 - Camera move: not offered for this model (describe the move in the prompt)
 - Repeatable with a seed: yes
@@ -82,4 +86,4 @@ From the vendor's own guide:
 
 The earlier Wan: a silent clip from a short formula. Pick the newer sibling for sound.
 
-Same family: Wan 3.0 Prime.
+Same family: Wan 3.0 Prime, HappyWan, HappyWan Prime.

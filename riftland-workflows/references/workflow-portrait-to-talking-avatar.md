@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "portrait-to-talking-avatar", version acf1ebe9037f, checksum 9aa9f1c3. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "portrait-to-talking-avatar", version 6d9b47adcb8a, checksum 9aa9f1c3. Do not edit. -->
 
 # Portrait to talking avatar
 

@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "long-video-by-chaining", version acf1ebe9037f, checksum 8687ccf5. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "long-video-by-chaining", version 6d9b47adcb8a, checksum ba47dbbb. Do not edit. -->
 
 # A longer video from several clips
 
@@ -6,13 +6,13 @@ Plan the keyframes as stills first, then make each clip from one frame to the ne
 
 ## When to use
 
-The user wants more than one clip can hold. First check whether a single clip is enough: some models make longer clips than others (models_explore lists the durations). When a story with continuity is the goal, use Riftland Cine instead.
+The user wants more than one clip can hold. First check whether a single clip is enough: some models make longer clips than others (models_explore lists the durations), and a model whose extend is true continues a finished clip into one longer file. When a story with continuity is the goal, use Riftland Cine instead.
 
 ## You need
 
 - The sequence as a list of keyframes: where the video starts, the points it passes through and where it ends.
 - A model that takes an end frame (models_explore lists endImage).
-- A way to join the clips: Riftland has no one-call joiner for arbitrary clips (see the limits).
+- A way to join the clips: an extension comes back as one file, but Riftland has no one-call joiner for separate clips (see the limits).
 
 ## Steps
 
@@ -28,9 +28,9 @@ The user wants more than one clip can hold. First check whether a single clip is
 }
 ```
 
-- Produces: Each video model's durations, startImage, endImage and sound.
+- Produces: Each video model's durations, startImage, endImage, extend and sound.
 - Feeds: Step 5 `generate_video`: model, one whose endImage is true.
-- The user decides: Whether one long clip from a model with long durations already does the job. If so, stop here and make it with `generate_video`.
+- The user decides: Whether one long clip from a model with long durations already does the job: if so, make it with `generate_video` and stop. Or whether extending does: on a model whose extend is true, `generate_video` with `extend_video` set to the clip and `duration` set to the seconds to add returns the clip followed by the new seconds, in one file; extend the result again for more. The keyframe steps below are for a video that must pass through pictures the user chooses, or a model that cannot extend.
 
 2. **Make the first keyframe**: `generate_image`
 
@@ -127,7 +127,7 @@ The user wants more than one clip can hold. First check whether a single clip is
 ```
 
 - Produces: A contact sheet of each clip: compare the last frame of one with the first frame of the next.
-- If it fails: If a join jumps, redo that clip with a simpler motion, or redo the keyframe it starts from.
+- If it fails: If a join jumps, redo that clip with a simpler motion, or redo the keyframe it starts from. When the pictures in between need not be chosen, extending one clip on a model whose extend is true has no join to jump.
 
 ## Spending
 
@@ -135,9 +135,9 @@ The user wants more than one clip can hold. First check whether a single clip is
 
 ## Limits
 
-- No tool extends a finished clip, and none exports a clip's last frame as an image to start the next one: `generate_video` takes only `start_image` and `end_image`, and `media_view` shows frames to you but gives no file. That is why the keyframes are made first, as stills.
+- An extension only continues from the end of a clip, on a model whose extend is true; its prompt cannot make it reach a chosen picture, and a clip that shows a real person cannot be extended. No tool exports a clip's last frame as an image to start the next one: `media_view` shows frames to you but gives no file. That is why, to pass through chosen pictures, the keyframes are made first, as stills.
 - Only Riftland Cine chains from a previous take's last frame: a shot with the continuous transition starts on it. That works inside a Cine project, not for clips made with `generate_video`.
-- No tool joins clips in one call. Hand the clips to the user's editor; or build the sequence in Riftland Cine, whose cut joins its takes; or write a timeline composition in a Motion Studio sandbox, which is authoring work.
+- No tool joins separate clips in one call (an extension joins only its own clip and the new seconds). Hand the clips to the user's editor; or build the sequence in Riftland Cine, whose cut joins its takes; or write a timeline composition in a Motion Studio sandbox, which is authoring work.
 - Matching keyframes keeps the subject and the place, not the motion: speed and camera movement can change at a join.
 
 ## See also

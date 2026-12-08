@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "rift-id-lora", version acf1ebe9037f, checksum 9e51eb4c. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "rift-id-lora", version 6d9b47adcb8a, checksum 98240c4f. Do not edit. -->
 
 # Rift ID · LoRA
 
@@ -65,7 +65,7 @@ Wearing a white space suit with the helmet under one arm, standing on a rust-red
 
 - Reference images: up to 4
 - Can change an existing image: no
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: fast
 - Repeatable with a seed: yes
 - Needs a character with a trained LoRA: yes

@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "kling-3", version acf1ebe9037f, checksum ba62a9ae. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "kling-3", version 6d9b47adcb8a, checksum d84db4c9. Do not edit. -->
 
 # Kling 3.0 Pro
 
@@ -66,11 +66,15 @@ Only motion and camera: the photo is the anchor.
 
 ## Facts
 
-- Durations: 3, 5, 8, 10, 15 s
+- Durations: 3–15 s
 - Resolutions: 1080p
 - Aspect ratios: 16:9, 9:16, 1:1
 - Start frame: optional
 - End frame: yes
+- Reference inputs: none
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: optional (it can be switched off)
 - Camera move: sent as prompt text (there is no separate camera control)
 - Repeatable with a seed: no
@@ -83,4 +87,4 @@ Only motion and camera: the photo is the anchor.
 
 The dialogue-and-shots Kling. Pick the earlier sibling for a simpler, steadier clip with sound, and the newest sibling for long clips and fast, tracked motion without sound.
 
-Same family: Kling 4.0, Kling 2.6 Pro.
+Same family: Kling 4.0, Kling 4.0 Flash, Kling 2.6 Pro.

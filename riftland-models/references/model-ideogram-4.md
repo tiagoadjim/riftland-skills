@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "ideogram-4", version acf1ebe9037f, checksum 00fefdff. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "ideogram-4", version 6d9b47adcb8a, checksum 9a907c7c. Do not edit. -->
 
 # Ideogram 4
 
@@ -69,7 +69,7 @@ From the vendor's own guide:
 
 - Reference images: none
 - Can change an existing image: no
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4
 - Speed: fast
 - Repeatable with a seed: no
 - Director tags (provisional): typography, design
@@ -78,4 +78,6 @@ From the vendor's own guide:
 
 ## In its family
 
-A text-and-layout specialist that takes no references. Pick it for designs made from words and placement; for edits or a character, pick another kind of model.
+The earlier text-and-layout specialist, text only. The newer sibling does the same work and also edits with references, so pick that one for new work.
+
+Same family: Ideogram 4.6.

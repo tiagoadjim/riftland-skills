@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "product-photography", version acf1ebe9037f, checksum b129717e. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "product-photography", version 6d9b47adcb8a, checksum b129717e. Do not edit. -->
 
 # Product photography looks
 

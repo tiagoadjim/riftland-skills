@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "hailuo-2.3", version acf1ebe9037f, checksum c2d0aaf7. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "hailuo-2.3", version 6d9b47adcb8a, checksum 3524569f. Do not edit. -->
 
 # Hailuo 2.3
 
@@ -72,6 +72,10 @@ From the vendor's own guide:
 - Aspect ratios: 16:9
 - Start frame: optional
 - End frame: no
+- Reference inputs: none
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: none
 - Camera move: sent as a native command, and as prompt text too
 - Repeatable with a seed: no
@@ -85,4 +89,4 @@ From the vendor's own guide:
 
 The character-motion MiniMax with native camera commands and no sound. Pick the newer sibling when you want sound.
 
-Same family: MiniMax H3.
+Same family: MiniMax H3, MiniMax H3 Highspeed, MiniMax H3 Lite.

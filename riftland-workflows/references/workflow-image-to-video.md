@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "image-to-video", version acf1ebe9037f, checksum ea55f1d4. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "image-to-video", version 6d9b47adcb8a, checksum ea55f1d4. Do not edit. -->
 
 # Image to video
 

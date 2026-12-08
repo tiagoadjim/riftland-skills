@@ -6,14 +6,15 @@ version: 1.0.0
 
 # How to ask: prompts and techniques
 
-For an image or a video, Riftland's director writes the prompt when you pass the user's words to `plan` and `create` (skill `create`). This skill is for when the words are yours to write, and for fixing a result that came out wrong. The technique guides are generated from Riftland's knowledge base and live in the references: open the one that matches the situation. Tools: `guide`, `create`, `plan`, `models_explore`.
+For an image or a video you write the prompt and it reaches the model as written (skill `create`: `generate_image`, `generate_video`). This skill is how to write it for each model, and how to fix a result that came out wrong. The technique guides are generated from Riftland's knowledge base and live in the references: open the one that matches the situation. Tools: `guide`, `models_explore`, `generate_image`, `generate_video`.
 
 ## Who writes the prompt
 | Situation | Who writes it | What you do |
 |---|---|---|
-| Any image or video request in the user's words | The director | Pass the words as said to `plan` and `create`. Do not rewrite, translate or embellish them. |
-| The user gives an exact prompt and wants it sent as written | Nobody changes it | `create` with `mode` `raw` (and `kind`), or `generate_image` and `generate_video` with `prompt_mode` `raw`. Raw is sent unchanged, so write for the model: open its card first. |
-| A tool with a prompt field and no director: the studios, editing, 3D, Cine frames and takes, or `generate_image` and `generate_video` when the director is off | You | Write it from the user's words with the technique for the job. When the tool takes a model, read that model's card. |
+| Any image or video request in the user's words | You | Pick the model from the shortlist (`models_explore` `list`), open its card, and write the prompt in English prose for it; `generate_image` / `generate_video` send it unchanged. |
+| The user gives an exact prompt and wants it sent as written | Nobody changes it | `generate_image` or `generate_video` with their text as `prompt`. |
+| The user asks Riftland to decide, or "change only X" on an earlier image | The director | `plan` and `create` with the user's words (`change_of` for a change). |
+| A tool with a prompt field: the studios, editing, 3D, Cine frames and takes | You | Write it from the user's words with the technique for the job. When the tool takes a model, read that model's card. |
 | The user asks you to write, improve or explain a prompt | You | Use the techniques below, show the prompt, and send it only on their word. |
 
 Spending, questions and delivery do not change in any row: the Riftland essentials at the end of this skill apply, and a `create`, `generate_image` or `generate_video` call always carries an agreed `max_credits`.
@@ -55,7 +56,7 @@ A job of several steps (an image that becomes a video, a series, an ad) is skill
 - Questions: ask only what you can't infer, at most 4, as labeled options, and skip what the conversation already answers. Default the rest and say your defaults in one line.
 - Riftland results: reuse them by id (`ast_…`, or the job id `job_…` / `job_…#2`) in any file field, and look at them with `media_view` (image, video frames, audio waveform). Never download a result to look at it or to upload it again.
 - User files: pass public https file URLs as they are. Attached in Claude: `media_upload` (`filename`), then run its `curl` on `/mnt/user-data/uploads/<name>` in your sandbox. With a shell, the same on the local file. No sandbox, no network or a failed PUT: `media_upload_widget` (the user drops the files in the chat and you get the ids in their next message); in clients without MCP Apps, the `browser_upload_url` of `media_upload`.
-- Words: for an image or a video, pass the user's own words to `plan` / `create` (skill `create`): Riftland's director writes the prompt and picks the model. In the studios Riftland runs no LLM over MCP: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
+- Words: for an image or a video you write the prompt and pick the model from the shortlist (`models_explore` `list`), then call `generate_image` / `generate_video` (skill `create`): the prompt reaches the model as you wrote it. In the studios Riftland runs no LLM over MCP either: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
 - Spending, images and videos (`create`, `generate_image`, `generate_video`): always send a `max_credits` the user agreed to in this conversation; a price above it spends nothing. No `quote` needed.
 - Spending, studios and every other paid tool: `quote` with the same tool and arguments before running it, and tell the user the credits. Get a yes above 100 credits unless they already approved that spend. Not enough credits: don't run it; share the buy link and offer a cheaper option.
 - Waiting: `jobs_wait` with every job id (`timeout_seconds` up to 55). Call it again while any job is queued or running, with a short progress note every few calls. If you can't keep waiting, share the `appUrl` and resume later with `jobs_get`.

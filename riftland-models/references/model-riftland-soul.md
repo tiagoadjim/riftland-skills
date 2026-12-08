@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "riftland-soul", version acf1ebe9037f, checksum 3b9ccfed. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "riftland-soul", version 6d9b47adcb8a, checksum fbf55dfd. Do not edit. -->
 
 # Riftland Rair
 
@@ -15,7 +15,7 @@ Riftland Rair: an editorial fashion look (real skin, studio light, film grain) t
 
 - Product shots or design with exact text: pick a typography or photoreal model.
 - Changing an existing image without restyling it: pick a model that edits references.
-- Illustration, anime or any non-photographic style: pick a model suited to it.
+- Illustration, anime, 3D, clay, plastic, toy or any non-photographic style, robots and creatures: pick a model suited to it (Riftland refuses them on this model).
 
 ## Strengths
 
@@ -66,7 +66,7 @@ A man in a cream linen suit leaning on a white railing by the sea, loosened coll
 
 - Reference images: up to 8
 - Can change an existing image: no
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: normal
 - Repeatable with a seed: yes
 - Riftland adds a look of its own to the prompt: yes

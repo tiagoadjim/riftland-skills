@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "flux-2-max", version acf1ebe9037f, checksum 596d74a0. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "flux-2-max", version 6d9b47adcb8a, checksum dde6bf98. Do not edit. -->
 
 # FLUX.2 Max
 
@@ -79,7 +79,7 @@ From the vendor's own guide:
 
 - Reference images: up to 8
 - Can change an existing image: yes
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: normal
 - Repeatable with a seed: yes
 - Director tags (provisional): photoreal, edit
@@ -89,4 +89,4 @@ From the vendor's own guide:
 
 The finishing FLUX.2: use it once a quicker sibling has settled the idea. Pick the quick sibling for drafts and the newest sibling for complex prompts.
 
-Same family: FLUX 3 Image, FLUX.2 Pro.
+Same family: FLUX 3.1 Image, FLUX 3 Image, FLUX 3 Image Klein, FLUX.2 Pro.

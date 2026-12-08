@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "product-to-ad", version acf1ebe9037f, checksum 238c9ce9. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "product-to-ad", version 6d9b47adcb8a, checksum 238c9ce9. Do not edit. -->
 
 # Product photo to product photos to a video ad
 

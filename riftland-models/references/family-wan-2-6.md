@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "wan-2.6", version acf1ebe9037f, checksum 54ab3b8f. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "wan-2.6", version 6d9b47adcb8a, checksum 54ab3b8f. Do not edit. -->
 
 # Alibaba Wan (Wan 2.6)
 

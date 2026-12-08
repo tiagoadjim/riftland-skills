@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "change-chain-and-upscale", version acf1ebe9037f, checksum 23f7743a. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "change-chain-and-upscale", version 6d9b47adcb8a, checksum 23f7743a. Do not edit. -->
 
 # Change chain, then upscale
 

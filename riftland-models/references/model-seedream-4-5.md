@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "seedream-4.5", version acf1ebe9037f, checksum 0b9bd4b7. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "seedream-4.5", version 6d9b47adcb8a, checksum 94e916c8. Do not edit. -->
 
 # Seedream 4.5
 
@@ -76,7 +76,7 @@ From the vendor's own guide:
 
 - Reference images: up to 8
 - Can change an existing image: yes
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: normal
 - Repeatable with a seed: yes
 - Director tags (provisional): photoreal, edit
@@ -86,4 +86,4 @@ From the vendor's own guide:
 
 The earlier Seedream, also the base of the editorial preset. Pick a newer sibling for edits that must hold over many rounds or for text inside the image.
 
-Same family: Seedream 5.5, Seedream 5.0 Pro.
+Same family: Seedream 5.5, Seedream 5.0 Pro, Seedream 5.0 Flash.

@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "seedance-2.0-fast", version acf1ebe9037f, checksum 25da8130. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "seedance-2.0-fast", version 6d9b47adcb8a, checksum 36c22f58. Do not edit. -->
 
 # Seedance 2.0 Fast
 
@@ -68,11 +68,16 @@ From the vendor's own guide:
 
 ## Facts
 
-- Durations: 4, 5, 8, 10, 12, 15 s
+- Durations: 4–15 s
 - Resolutions: 480p, 720p
 - Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
 - Start frame: optional
 - End frame: yes
+- Reference inputs: up to 9 images, 3 videos, 3 audio files (named @Image1, @Video1, @Audio1 in the prompt; not with a start or end frame)
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
+- Real people: a reference image or video that shows a real person needs the user's consent.
 - Sound: optional (it can be switched off)
 - Camera move: not offered for this model (describe the move in the prompt)
 - Repeatable with a seed: no
@@ -80,9 +85,10 @@ From the vendor's own guide:
 - Recommended pick for: no mode today
 - An end frame needs a start frame: without one the request is refused (nothing is charged).
 - A start or end frame that shows a real person is not accepted: the clip is not made (nothing stays charged) and the message points to another model.
+- A reference audio needs at least one reference image or video with it: audio alone is refused (nothing is charged).
 
 ## In its family
 
 The quick Seedance: use it to try ideas, then finish on the standard or newest sibling.
 
-Same family: Seedance 2.5, Seedance 2.0.
+Same family: Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Mini, Seedance 1.0 Pro, Seedance 1.0 Pro Fast.

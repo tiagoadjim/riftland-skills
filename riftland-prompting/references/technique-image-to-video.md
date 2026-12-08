@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "image-to-video", version acf1ebe9037f, checksum d0680d43. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "image-to-video", version 6d9b47adcb8a, checksum d0680d43. Do not edit. -->
 
 # Image to video
 

@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "minimax-h3", version acf1ebe9037f, checksum 02accc6d. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "minimax-h3", version 6d9b47adcb8a, checksum 4f080e2c. Do not edit. -->
 
 # MiniMax H3
 
@@ -66,11 +66,15 @@ Riftland wrote this example from general video technique applied to this model (
 
 ## Facts
 
-- Durations: 4, 5, 6, 8, 10, 12, 15 s
+- Durations: 4–15 s
 - Resolutions: 720p, 1080p
 - Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
 - Start frame: optional
 - End frame: yes
+- Reference inputs: up to 9 images, 3 videos, 3 audio files (named @Image1, @Video1, @Audio1 in the prompt; not with a start or end frame)
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: always on (it cannot be switched off)
 - Camera move: not offered for this model (describe the move in the prompt)
 - Repeatable with a seed: yes
@@ -79,9 +83,10 @@ Riftland wrote this example from general video technique applied to this model (
 - Sound is always on: there is no switch.
 - An end frame needs a start frame: without one the request is refused (nothing is charged).
 - Renders 720p as 768p and 1080p as 1440p.
+- A reference audio needs at least one reference image or video with it: audio alone is refused (nothing is charged).
 
 ## In its family
 
 The sound-always MiniMax. Pick the other MiniMax model for character motion and expressions with native camera commands, and a model with a sound switch when you may want silence.
 
-Same family: Hailuo 2.3.
+Same family: MiniMax H3 Highspeed, MiniMax H3 Lite, Hailuo 2.3.

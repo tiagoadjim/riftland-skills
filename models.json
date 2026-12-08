@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "note": "A snapshot of Riftland's router and model cards. The live answer is models_explore with action recommended or get, and guide (MCP), or riftland models --recommended (CLI). Do not hard-code a model from it.",
-  "recommendationsVersion": "bf497c68",
-  "knowledgeVersion": "acf1ebe9037f",
-  "generatedOn": "2026-11-12",
+  "recommendationsVersion": "c2aff75c",
+  "knowledgeVersion": "6d9b47adcb8a",
+  "generatedOn": "2026-12-08",
   "recommended": [
     {
       "mode": "photo",
@@ -19,7 +19,10 @@
       "params": {
         "aspect": "4:3"
       },
-      "alternatives": {}
+      "alternatives": {
+        "fast": "seedream-5-flash",
+        "cheap": "seedream-5-flash"
+      }
     },
     {
       "mode": "portrait",
@@ -69,7 +72,10 @@
       "params": {
         "aspect": "1:1"
       },
-      "alternatives": {}
+      "alternatives": {
+        "fast": "seedream-5-flash",
+        "cheap": "seedream-5-flash"
+      }
     },
     {
       "mode": "lifestyle",
@@ -85,7 +91,10 @@
       "params": {
         "aspect": "4:3"
       },
-      "alternatives": {}
+      "alternatives": {
+        "fast": "seedream-5-flash",
+        "cheap": "seedream-5-flash"
+      }
     },
     {
       "mode": "social_post",
@@ -99,11 +108,11 @@
       "modelLabel": "GPT Image 2.6 Sunburst",
       "reason": "Best for graphic design layouts",
       "params": {
-        "aspect": "3:4"
+        "aspect": "4:5"
       },
       "alternatives": {
-        "fast": "ideogram-4",
-        "cheap": "gpt-image-2.5-flare"
+        "fast": "minimax-h3-image-highspeed",
+        "cheap": "minimax-h3-image"
       }
     },
     {
@@ -121,8 +130,8 @@
         "aspect": "3:4"
       },
       "alternatives": {
-        "fast": "ideogram-4",
-        "cheap": "gpt-image-2.5-flare"
+        "fast": "minimax-h3-image-highspeed",
+        "cheap": "minimax-h3-image"
       }
     },
     {
@@ -151,16 +160,13 @@
         "en": "Illustration"
       },
       "when": "A drawn or painted image, not a photograph: cartoon, editorial, concept art, picture-book.",
-      "model": "gpt-image-2.6-sunburst",
-      "modelLabel": "GPT Image 2.6 Sunburst",
-      "reason": "Best for graphic design layouts",
+      "model": "recraft-v4.1",
+      "modelLabel": "Recraft V4.1",
+      "reason": "Best for illustrations",
       "params": {
         "aspect": "1:1"
       },
-      "alternatives": {
-        "fast": "ideogram-4",
-        "cheap": "gpt-image-2.5-flare"
-      }
+      "alternatives": {}
     },
     {
       "mode": "edit",
@@ -177,7 +183,8 @@
         "aspect": "1:1"
       },
       "alternatives": {
-        "cheap": "seedream-4.5"
+        "fast": "seedream-5-flash",
+        "cheap": "seedream-5-flash"
       }
     },
     {
@@ -305,12 +312,40 @@
       "label": "Seedream 5.0 Pro"
     },
     {
+      "id": "seedream-5-flash",
+      "label": "Seedream 5.0 Flash"
+    },
+    {
+      "id": "flux-3.1",
+      "label": "FLUX 3.1 Image"
+    },
+    {
       "id": "flux-3",
       "label": "FLUX 3 Image"
     },
     {
+      "id": "flux-3-klein",
+      "label": "FLUX 3 Image Klein"
+    },
+    {
       "id": "qwen-image-3",
       "label": "Qwen Image 3"
+    },
+    {
+      "id": "minimax-h3-image",
+      "label": "MiniMax H3 Image"
+    },
+    {
+      "id": "minimax-h3-image-highspeed",
+      "label": "MiniMax H3 Image Highspeed"
+    },
+    {
+      "id": "ideogram-4.6",
+      "label": "Ideogram 4.6"
+    },
+    {
+      "id": "krea-3",
+      "label": "Krea 3"
     },
     {
       "id": "flux-2-max",
@@ -376,10 +411,28 @@
         "best_for": "Precise edits of an image you upload; Infographics and layouts that need controlled changes; Photoreal scenes from a clear brief"
       },
       {
+        "id": "seedream-5-flash",
+        "label": "Seedream 5.0 Flash",
+        "family": "ByteDance Seedream",
+        "best_for": "Fast drafts and many variations of one idea; Photoreal scenes and product shots from a clear brief; Quick edits of an image you upload: replace one object, keep the rest"
+      },
+      {
+        "id": "flux-3.1",
+        "label": "FLUX 3.1 Image",
+        "family": "Black Forest Labs FLUX",
+        "best_for": "Final images at large sizes; Precise edits of an image you upload, with several references; Complex prompts with many parts"
+      },
+      {
         "id": "flux-3",
         "label": "FLUX 3 Image",
         "family": "Black Forest Labs FLUX",
         "best_for": "Complex prompts with many parts; Whole-image changes: weather, relighting, colour grading and text edits; Images with a short title or sign"
+      },
+      {
+        "id": "flux-3-klein",
+        "label": "FLUX 3 Image Klein",
+        "family": "Black Forest Labs FLUX",
+        "best_for": "Fast drafts to explore an idea before the final version; Many variations of one prompt; Simple edits of an image you upload"
       },
       {
         "id": "qwen-image-3",
@@ -388,10 +441,40 @@
         "best_for": "Newspaper pages, menus and storyboards with many regions; Posters with text in several languages; Very small text that must stay readable"
       },
       {
+        "id": "minimax-h3-image",
+        "label": "MiniMax H3 Image",
+        "family": "MiniMax Image",
+        "best_for": "Posters and infographics with a lot of text; Product and marketing visuals with a set layout; Scenes that merge several subjects from references"
+      },
+      {
+        "id": "minimax-h3-image-highspeed",
+        "label": "MiniMax H3 Image Highspeed",
+        "family": "MiniMax Image",
+        "best_for": "Quick rounds of a poster or a layout before the final version; Many variations of one design; Iterative edits of an image you upload"
+      },
+      {
+        "id": "recraft-v4.1",
+        "label": "Recraft V4.1",
+        "family": "Recraft",
+        "best_for": "Icons, spot illustrations and simple graphics; Clean 3D renders and soft gradients for a landing page; Product shots with a polished, designed look"
+      },
+      {
+        "id": "ideogram-4.6",
+        "label": "Ideogram 4.6",
+        "family": "Ideogram",
+        "best_for": "Posters and flyers with a headline and supporting lines; Layouts where each element has a place: title, badge, caption; Graphics in a brand palette given as colour names or hex codes"
+      },
+      {
         "id": "ideogram-4",
         "label": "Ideogram 4",
         "family": "Ideogram",
         "best_for": "Posters and flyers with a headline and supporting lines; Layouts where each element has a place: title, badge, caption; Graphics in a brand palette given as colour names or hex codes"
+      },
+      {
+        "id": "krea-3",
+        "label": "Krea 3",
+        "family": "Krea",
+        "best_for": "Photographs with raw texture, grain and a cinematic look; Changing one part of an image you upload and keeping the rest; Product photos with a stylised, art-directed look"
       },
       {
         "id": "krea-2",
@@ -462,6 +545,12 @@
         "best_for": "Long clips that follow one subject; Fast action and orbit or tracking camera moves; A wide cinematic frame"
       },
       {
+        "id": "kling-4-flash",
+        "label": "Kling 4.0 Flash",
+        "family": "Kuaishou Kling",
+        "best_for": "Social clips where a smaller output is enough (upscale the finished clip in one click); Previews and rehearsals of a longer production; Animating a still image from a start frame"
+      },
+      {
         "id": "kling-2.6",
         "label": "Kling 2.6 Pro",
         "family": "Kuaishou Kling",
@@ -474,6 +563,18 @@
         "best_for": "Long cinematic takes in one pass; A planned sequence of shots with time ranges; Clips with sound, speech and ambience"
       },
       {
+        "id": "seedance-2.5-draft",
+        "label": "Seedance 2.5 Draft",
+        "family": "ByteDance Seedance",
+        "best_for": "Checking a take before paying for the full-quality version; Long takes whose framing and timing you want to approve first; The same uses as the standard model, previewed"
+      },
+      {
+        "id": "seedance-2.5-flash",
+        "label": "Seedance 2.5 Flash",
+        "family": "ByteDance Seedance",
+        "best_for": "High-volume iteration and previews of a long take; Social clips that don't need the sharpest output (upscale the finished clip in one click); Trying references, frames or an extension before a final render"
+      },
+      {
         "id": "seedance-2.0",
         "label": "Seedance 2.0",
         "family": "ByteDance Seedance",
@@ -484,6 +585,24 @@
         "label": "Seedance 2.0 Fast",
         "family": "ByteDance Seedance",
         "best_for": "Rehearsing a shot before a final render; Quick tests of a prompt or a camera move; Short clips with sound"
+      },
+      {
+        "id": "seedance-2.0-mini",
+        "label": "Seedance 2.0 Mini",
+        "family": "ByteDance Seedance",
+        "best_for": "Fast concepting and many variations of an idea; Short clips with sound while an idea is still being explored; Animating a still image"
+      },
+      {
+        "id": "seedance-1.0-pro",
+        "label": "Seedance 1.0 Pro",
+        "family": "ByteDance Seedance",
+        "best_for": "Silent b-roll and product shots in volume; Animating a still image, with an exact last frame when needed; Clips that get their sound or music added afterwards"
+      },
+      {
+        "id": "seedance-1.0-pro-fast",
+        "label": "Seedance 1.0 Pro Fast",
+        "family": "ByteDance Seedance",
+        "best_for": "Quick tests of a prompt, a framing or a camera move; Many silent variations of one idea; Animating a still image"
       },
       {
         "id": "veo-3.1",
@@ -510,6 +629,18 @@
         "best_for": "Clips with speech, music and sound effects in one pass; A planned sequence of timed shots; Animating a still image"
       },
       {
+        "id": "happywan",
+        "label": "HappyWan",
+        "family": "Alibaba Wan",
+        "best_for": "Long takes in one pass; Ad films and short series where characters and products must stay the same; A large set of reference images, videos and audio clips"
+      },
+      {
+        "id": "happywan-prime",
+        "label": "HappyWan Prime",
+        "family": "Alibaba Wan",
+        "best_for": "Long takes in one pass when the render time matters; Ad films and short series where characters and products must stay the same; A large set of reference images, videos and audio clips"
+      },
+      {
         "id": "flux-3-video",
         "label": "FLUX.3 Video",
         "family": "Black Forest Labs FLUX Video",
@@ -520,6 +651,24 @@
         "label": "MiniMax H3",
         "family": "MiniMax",
         "best_for": "Clips with their own sound track, such as ambience and speech; Product and brand clips with a name or label in view; Animating a still image"
+      },
+      {
+        "id": "minimax-h3-highspeed",
+        "label": "MiniMax H3 Highspeed",
+        "family": "MiniMax",
+        "best_for": "Everyday social clips with their own sound track; Animating a still image, or moving between a first and a last frame; Clips that hold a character or a voice from references"
+      },
+      {
+        "id": "minimax-h3-lite",
+        "label": "MiniMax H3 Lite",
+        "family": "MiniMax",
+        "best_for": "Concept previews and creative drafts with sound; Many variations that explore a direction before the final render; Animating a still image, or moving between a first and a last frame"
+      },
+      {
+        "id": "magi-2",
+        "label": "MAGI-2",
+        "family": "Sand AI MAGI",
+        "best_for": "Dialogue scenes with lip-sync; Long single takes; Video with sound for series, variants and longer edits"
       },
       {
         "id": "hailuo-2.3",

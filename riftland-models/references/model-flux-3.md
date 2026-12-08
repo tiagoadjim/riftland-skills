@@ -1,8 +1,8 @@
-<!-- generated from Riftland's knowledge base: model "flux-3", version acf1ebe9037f, checksum 31555d20. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "flux-3", version 6d9b47adcb8a, checksum e18ab2c0. Do not edit. -->
 
 # FLUX 3 Image
 
-The newest FLUX image model: better with complex prompts and text, and with changes to a whole image.
+FLUX 3: better with complex prompts and text than the earlier FLUX models, and with changes to a whole image.
 
 ## Use it for
 
@@ -77,7 +77,7 @@ From the vendor's own guide:
 
 - Reference images: up to 8
 - Can change an existing image: yes
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: normal
 - Repeatable with a seed: no
 - Director tags (provisional): edit
@@ -85,6 +85,6 @@ From the vendor's own guide:
 
 ## In its family
 
-The newest FLUX: pick it for complex prompts and whole-image changes. The earlier siblings stay good for exact colours and quick or top-quality still images.
+The first FLUX 3: pick it for complex prompts and whole-image changes. Its point release is the default for new work; the earlier siblings stay good for exact colours and quick or top-quality still images.
 
-Same family: FLUX.2 Max, FLUX.2 Pro.
+Same family: FLUX 3.1 Image, FLUX 3 Image Klein, FLUX.2 Max, FLUX.2 Pro.

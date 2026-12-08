@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "flux-3-video", version acf1ebe9037f, checksum 1dbd85c8. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "flux-3-video", version 6d9b47adcb8a, checksum 91baa04c. Do not edit. -->
 
 # FLUX.3 Video
 
@@ -69,11 +69,15 @@ Core summary: a quiet moment in a flat when a letter arrives. Subject: a young m
 
 ## Facts
 
-- Durations: 5, 8, 10, 15, 20 s
+- Durations: 5–20 s
 - Resolutions: 720p, 1080p
 - Aspect ratios: 16:9, 9:16, 1:1, 4:3, 3:4, 21:9
 - Start frame: optional
 - End frame: no
+- Reference inputs: none
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: optional (it can be switched off)
 - Camera move: not offered for this model (describe the move in the prompt)
 - Repeatable with a seed: no

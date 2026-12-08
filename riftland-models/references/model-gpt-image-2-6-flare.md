@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "gpt-image-2.6-flare", version acf1ebe9037f, checksum 61943a84. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "gpt-image-2.6-flare", version 6d9b47adcb8a, checksum 55133d84. Do not edit. -->
 
 # GPT Image 2.6 Flare
 
@@ -79,7 +79,7 @@ From the vendor's own guide:
 
 - Reference images: up to 8
 - Can change an existing image: yes
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: normal
 - Repeatable with a seed: no
 - Files: PNG, JPG, WEBP, SVG, GIF. SVG is a vector file and GIF an animated image (up to 16 frames); both come from the prompt alone.

@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "nano-banana", version acf1ebe9037f, checksum 63484a41. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "nano-banana", version 6d9b47adcb8a, checksum 63484a41. Do not edit. -->
 
 # Google Nano Banana
 

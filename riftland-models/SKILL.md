@@ -31,7 +31,7 @@ Every card has the same sections:
 - **Strengths** and **Watch out for**: plain statements, each marked with its evidence: [V] the maker's own claim, [I] an independent report, [R] what Riftland's catalog or pipeline enforces. Take [V] as a hint, [R] as a fact.
 - **How to prompt it**: order, length, exact words, edits, references, what to leave out, camera, sound. Follow it when you write a prompt yourself (skill `prompting`).
 - **Examples**: a request and the prompt form that works.
-- **Facts**: durations, resolutions, formats, reference slots, frames, audio and edit capability.
+- **Facts**: durations, resolutions, formats, reference slots (for a video: reference images, videos and audio files), frames, extend, drafts, audio and edit capability.
 - **In its family**: when to pick this model and when a sibling.
 A card that opens with a Preview or Deprecated status says so: prefer a current model for new work.
 
@@ -53,11 +53,11 @@ Starting points from the cards, by need. Open the family file to see its models 
 | Precise edits of an image they have | [Google Nano Banana](references/family-nano-banana.md), [ByteDance Seedream and Riftland](references/family-seedream.md), [GPT Image](references/family-gpt-image.md) |
 | The same person across images (a trained identity; see technique `consistency` in skill `prompting`) | [Riftland](references/family-flux-lora.md) |
 | A vector file or a transparent background | [GPT Image](references/family-gpt-image.md) |
-| A video with dialogue and sound | [Google Veo](references/family-veo.md), [Kuaishou Kling (Kling 3.0 Pro)](references/family-kling.md), [Alibaba Wan (Wan 3.0 Prime)](references/family-wan-3.md), [ByteDance Seedance](references/family-seedance.md), [MiniMax (MiniMax H3)](references/family-minimax-h3.md), [Black Forest Labs FLUX Video](references/family-flux-video.md) |
-| Long clips that follow one subject | [Kuaishou Kling (Kling 4.0)](references/family-kling-4.md), [ByteDance Seedance](references/family-seedance.md) |
-| Several shots in one clip | [Kuaishou Kling (Kling 3.0 Pro)](references/family-kling.md), [ByteDance Seedance](references/family-seedance.md), [Alibaba Wan (Wan 3.0 Prime)](references/family-wan-3.md), [Black Forest Labs FLUX Video](references/family-flux-video.md) |
-| Animating an image | [Kuaishou Kling (Kling 2.6 Pro)](references/family-kling-2-6.md), [ByteDance Seedance](references/family-seedance.md), [Alibaba Wan (Wan 2.6)](references/family-wan-2-6.md), [MiniMax (Hailuo 2.3)](references/family-hailuo.md), [MiniMax (MiniMax H3)](references/family-minimax-h3.md) |
-| Cheap or fast drafts before the final | [Google Nano Banana](references/family-nano-banana.md), [ByteDance Seedance](references/family-seedance.md), [Google Veo](references/family-veo.md) |
+| A video with dialogue and sound | [Google Veo](references/family-veo.md), [Kuaishou Kling (Kling 3.0 Pro)](references/family-kling.md), [Alibaba Wan (Wan 3.0 Prime, HappyWan, HappyWan Prime)](references/family-wan-3.md), [ByteDance Seedance (Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini)](references/family-seedance.md), [MiniMax (MiniMax H3, MiniMax H3 Highspeed, MiniMax H3 Lite)](references/family-minimax-h3.md), [Black Forest Labs FLUX Video](references/family-flux-video.md) |
+| Long clips that follow one subject | [Kuaishou Kling (Kling 4.0, Kling 4.0 Flash)](references/family-kling-4.md), [ByteDance Seedance (Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini)](references/family-seedance.md) |
+| Several shots in one clip | [Kuaishou Kling (Kling 3.0 Pro)](references/family-kling.md), [ByteDance Seedance (Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini)](references/family-seedance.md), [Alibaba Wan (Wan 3.0 Prime, HappyWan, HappyWan Prime)](references/family-wan-3.md), [Black Forest Labs FLUX Video](references/family-flux-video.md) |
+| Animating an image | [Kuaishou Kling (Kling 2.6 Pro)](references/family-kling-2-6.md), [ByteDance Seedance (Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini)](references/family-seedance.md), [Alibaba Wan (Wan 2.6)](references/family-wan-2-6.md), [MiniMax (Hailuo 2.3)](references/family-hailuo.md), [MiniMax (MiniMax H3, MiniMax H3 Highspeed, MiniMax H3 Lite)](references/family-minimax-h3.md) |
+| Cheap or fast drafts before the final | [Google Nano Banana](references/family-nano-banana.md), [ByteDance Seedance (Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini)](references/family-seedance.md), [Google Veo](references/family-veo.md) |
 
 Every model, with its family and best use: [Models index](references/models-index.md). After choosing: how to ask it is skill `prompting`, a job of several steps is skill `workflows`, and making the image or video is skill `create`.
 
@@ -69,7 +69,7 @@ Nothing here changes them: the Riftland essentials at the end of this skill appl
 - Questions: ask only what you can't infer, at most 4, as labeled options, and skip what the conversation already answers. Default the rest and say your defaults in one line.
 - Riftland results: reuse them by id (`ast_…`, or the job id `job_…` / `job_…#2`) in any file field, and look at them with `media_view` (image, video frames, audio waveform). Never download a result to look at it or to upload it again.
 - User files: pass public https file URLs as they are. Attached in Claude: `media_upload` (`filename`), then run its `curl` on `/mnt/user-data/uploads/<name>` in your sandbox. With a shell, the same on the local file. No sandbox, no network or a failed PUT: `media_upload_widget` (the user drops the files in the chat and you get the ids in their next message); in clients without MCP Apps, the `browser_upload_url` of `media_upload`.
-- Words: for an image or a video, pass the user's own words to `plan` / `create` (skill `create`): Riftland's director writes the prompt and picks the model. In the studios Riftland runs no LLM over MCP: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
+- Words: for an image or a video you write the prompt and pick the model from the shortlist (`models_explore` `list`), then call `generate_image` / `generate_video` (skill `create`): the prompt reaches the model as you wrote it. In the studios Riftland runs no LLM over MCP either: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
 - Spending, images and videos (`create`, `generate_image`, `generate_video`): always send a `max_credits` the user agreed to in this conversation; a price above it spends nothing. No `quote` needed.
 - Spending, studios and every other paid tool: `quote` with the same tool and arguments before running it, and tell the user the credits. Get a yes above 100 credits unless they already approved that spend. Not enough credits: don't run it; share the buy link and offer a cheaper option.
 - Waiting: `jobs_wait` with every job id (`timeout_seconds` up to 55). Call it again while any job is queued or running, with a short progress note every few calls. If you can't keep waiting, share the `appUrl` and resume later with `jobs_get`.
@@ -90,25 +90,37 @@ Read a reference only when its line applies; none is needed for a plain request.
 - [Family: Ideogram](references/family-ideogram.md) — read when a need points to the Ideogram models, or you are choosing between them.
 - [Family: Krea](references/family-krea.md) — read when a need points to the Krea models, or you are choosing between them.
 - [Family: Riftland](references/family-flux-lora.md) — read when a need points to the Riftland models, or you are choosing between them.
+- [Family: MiniMax Image](references/family-minimax-image.md) — read when a need points to the MiniMax Image models, or you are choosing between them.
+- [Family: Recraft](references/family-recraft.md) — read when a need points to the Recraft models, or you are choosing between them.
 - [Family: Kuaishou Kling (Kling 3.0 Pro)](references/family-kling.md) — read when a need points to the Kuaishou Kling (Kling 3.0 Pro) models, or you are choosing between them.
 - [Family: Kuaishou Kling (Kling 2.6 Pro)](references/family-kling-2-6.md) — read when a need points to the Kuaishou Kling (Kling 2.6 Pro) models, or you are choosing between them.
-- [Family: Kuaishou Kling (Kling 4.0)](references/family-kling-4.md) — read when a need points to the Kuaishou Kling (Kling 4.0) models, or you are choosing between them.
-- [Family: ByteDance Seedance](references/family-seedance.md) — read when a need points to the ByteDance Seedance models, or you are choosing between them.
+- [Family: Kuaishou Kling (Kling 4.0, Kling 4.0 Flash)](references/family-kling-4.md) — read when a need points to the Kuaishou Kling (Kling 4.0, Kling 4.0 Flash) models, or you are choosing between them.
+- [Family: ByteDance Seedance (Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini)](references/family-seedance.md) — read when a need points to the ByteDance Seedance (Seedance 2.5, Seedance 2.5 Draft, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini) models, or you are choosing between them.
+- [Family: ByteDance Seedance (Seedance 1.0 Pro, Seedance 1.0 Pro Fast)](references/family-seedance-1.md) — read when a need points to the ByteDance Seedance (Seedance 1.0 Pro, Seedance 1.0 Pro Fast) models, or you are choosing between them.
 - [Family: Google Veo](references/family-veo.md) — read when a need points to the Google Veo models, or you are choosing between them.
 - [Family: Alibaba Wan (Wan 2.6)](references/family-wan-2-6.md) — read when a need points to the Alibaba Wan (Wan 2.6) models, or you are choosing between them.
-- [Family: Alibaba Wan (Wan 3.0 Prime)](references/family-wan-3.md) — read when a need points to the Alibaba Wan (Wan 3.0 Prime) models, or you are choosing between them.
+- [Family: Alibaba Wan (Wan 3.0 Prime, HappyWan, HappyWan Prime)](references/family-wan-3.md) — read when a need points to the Alibaba Wan (Wan 3.0 Prime, HappyWan, HappyWan Prime) models, or you are choosing between them.
 - [Family: Black Forest Labs FLUX Video](references/family-flux-video.md) — read when a need points to the Black Forest Labs FLUX Video models, or you are choosing between them.
 - [Family: MiniMax (Hailuo 2.3)](references/family-hailuo.md) — read when a need points to the MiniMax (Hailuo 2.3) models, or you are choosing between them.
-- [Family: MiniMax (MiniMax H3)](references/family-minimax-h3.md) — read when a need points to the MiniMax (MiniMax H3) models, or you are choosing between them.
+- [Family: MiniMax (MiniMax H3, MiniMax H3 Highspeed, MiniMax H3 Lite)](references/family-minimax-h3.md) — read when a need points to the MiniMax (MiniMax H3, MiniMax H3 Highspeed, MiniMax H3 Lite) models, or you are choosing between them.
+- [Family: Sand AI MAGI](references/family-magi-2.md) — read when a need points to the Sand AI MAGI models, or you are choosing between them.
 - [Nano Banana 2.1](references/model-nano-banana-2-1.md) — read when the request fits or names Nano Banana 2.1: its uses, how to prompt it, its limits and facts.
 - [GPT Image 2.6 Flare](references/model-gpt-image-2-6-flare.md) — read when the request fits or names GPT Image 2.6 Flare: its uses, how to prompt it, its limits and facts.
 - [GPT Image 2.6 Sunburst](references/model-gpt-image-2-6-sunburst.md) — read when the request fits or names GPT Image 2.6 Sunburst: its uses, how to prompt it, its limits and facts.
 - [GPT Image 2.5 Flare](references/model-gpt-image-2-5-flare.md) — read when the request fits or names GPT Image 2.5 Flare: its uses, how to prompt it, its limits and facts.
 - [Seedream 5.5](references/model-seedream-5-5.md) — read when the request fits or names Seedream 5.5: its uses, how to prompt it, its limits and facts.
 - [Seedream 5.0 Pro](references/model-seedream-5-pro.md) — read when the request fits or names Seedream 5.0 Pro: its uses, how to prompt it, its limits and facts.
+- [Seedream 5.0 Flash](references/model-seedream-5-flash.md) — read when the request fits or names Seedream 5.0 Flash: its uses, how to prompt it, its limits and facts.
+- [FLUX 3.1 Image](references/model-flux-3-1.md) — read when the request fits or names FLUX 3.1 Image: its uses, how to prompt it, its limits and facts.
 - [FLUX 3 Image](references/model-flux-3.md) — read when the request fits or names FLUX 3 Image: its uses, how to prompt it, its limits and facts.
+- [FLUX 3 Image Klein](references/model-flux-3-klein.md) — read when the request fits or names FLUX 3 Image Klein: its uses, how to prompt it, its limits and facts.
 - [Qwen Image 3](references/model-qwen-image-3.md) — read when the request fits or names Qwen Image 3: its uses, how to prompt it, its limits and facts.
+- [MiniMax H3 Image](references/model-minimax-h3-image.md) — read when the request fits or names MiniMax H3 Image: its uses, how to prompt it, its limits and facts.
+- [MiniMax H3 Image Highspeed](references/model-minimax-h3-image-highspeed.md) — read when the request fits or names MiniMax H3 Image Highspeed: its uses, how to prompt it, its limits and facts.
+- [Recraft V4.1](references/model-recraft-v4-1.md) — read when the request fits or names Recraft V4.1: its uses, how to prompt it, its limits and facts.
+- [Ideogram 4.6](references/model-ideogram-4-6.md) — read when the request fits or names Ideogram 4.6: its uses, how to prompt it, its limits and facts.
 - [Ideogram 4](references/model-ideogram-4.md) — read when the request fits or names Ideogram 4: its uses, how to prompt it, its limits and facts.
+- [Krea 3](references/model-krea-3.md) — read when the request fits or names Krea 3: its uses, how to prompt it, its limits and facts.
 - [Krea 2 Large](references/model-krea-2.md) — read when the request fits or names Krea 2 Large: its uses, how to prompt it, its limits and facts.
 - [FLUX.2 Max](references/model-flux-2-max.md) — read when the request fits or names FLUX.2 Max: its uses, how to prompt it, its limits and facts.
 - [Nano Banana 2](references/model-nano-banana-2.md) — read when the request fits or names Nano Banana 2: its uses, how to prompt it, its limits and facts.
@@ -120,15 +132,26 @@ Read a reference only when its line applies; none is needed for a plain request.
 - [Riftland Rair](references/model-riftland-soul.md) — read when the request fits or names Riftland Rair: its uses, how to prompt it, its limits and facts.
 - [Kling 3.0 Pro](references/model-kling-3.md) — read when the request fits or names Kling 3.0 Pro: its uses, how to prompt it, its limits and facts.
 - [Kling 4.0](references/model-kling-4.md) — read when the request fits or names Kling 4.0: its uses, how to prompt it, its limits and facts.
+- [Kling 4.0 Flash](references/model-kling-4-flash.md) — read when the request fits or names Kling 4.0 Flash: its uses, how to prompt it, its limits and facts.
 - [Kling 2.6 Pro](references/model-kling-2-6.md) — read when the request fits or names Kling 2.6 Pro: its uses, how to prompt it, its limits and facts.
 - [Seedance 2.5](references/model-seedance-2-5.md) — read when the request fits or names Seedance 2.5: its uses, how to prompt it, its limits and facts.
+- [Seedance 2.5 Draft](references/model-seedance-2-5-draft.md) — read when the request fits or names Seedance 2.5 Draft: its uses, how to prompt it, its limits and facts.
+- [Seedance 2.5 Flash](references/model-seedance-2-5-flash.md) — read when the request fits or names Seedance 2.5 Flash: its uses, how to prompt it, its limits and facts.
 - [Seedance 2.0](references/model-seedance-2-0.md) — read when the request fits or names Seedance 2.0: its uses, how to prompt it, its limits and facts.
 - [Seedance 2.0 Fast](references/model-seedance-2-0-fast.md) — read when the request fits or names Seedance 2.0 Fast: its uses, how to prompt it, its limits and facts.
+- [Seedance 2.0 Mini](references/model-seedance-2-0-mini.md) — read when the request fits or names Seedance 2.0 Mini: its uses, how to prompt it, its limits and facts.
+- [Seedance 1.0 Pro](references/model-seedance-1-0-pro.md) — read when the request fits or names Seedance 1.0 Pro: its uses, how to prompt it, its limits and facts.
+- [Seedance 1.0 Pro Fast](references/model-seedance-1-0-pro-fast.md) — read when the request fits or names Seedance 1.0 Pro Fast: its uses, how to prompt it, its limits and facts.
 - [Veo 3.1](references/model-veo-3-1.md) — read when the request fits or names Veo 3.1: its uses, how to prompt it, its limits and facts.
 - [Veo 3.1 Fast](references/model-veo-3-1-fast.md) — read when the request fits or names Veo 3.1 Fast: its uses, how to prompt it, its limits and facts.
 - [Wan 2.6](references/model-wan-2-6.md) — read when the request fits or names Wan 2.6: its uses, how to prompt it, its limits and facts.
 - [Wan 3.0 Prime](references/model-wan-3-prime.md) — read when the request fits or names Wan 3.0 Prime: its uses, how to prompt it, its limits and facts.
+- [HappyWan](references/model-happywan.md) — read when the request fits or names HappyWan: its uses, how to prompt it, its limits and facts.
+- [HappyWan Prime](references/model-happywan-prime.md) — read when the request fits or names HappyWan Prime: its uses, how to prompt it, its limits and facts.
 - [FLUX.3 Video](references/model-flux-3-video.md) — read when the request fits or names FLUX.3 Video: its uses, how to prompt it, its limits and facts.
 - [MiniMax H3](references/model-minimax-h3.md) — read when the request fits or names MiniMax H3: its uses, how to prompt it, its limits and facts.
+- [MiniMax H3 Highspeed](references/model-minimax-h3-highspeed.md) — read when the request fits or names MiniMax H3 Highspeed: its uses, how to prompt it, its limits and facts.
+- [MiniMax H3 Lite](references/model-minimax-h3-lite.md) — read when the request fits or names MiniMax H3 Lite: its uses, how to prompt it, its limits and facts.
+- [MAGI-2](references/model-magi-2.md) — read when the request fits or names MAGI-2: its uses, how to prompt it, its limits and facts.
 - [Hailuo 2.3](references/model-hailuo-2-3.md) — read when the request fits or names Hailuo 2.3: its uses, how to prompt it, its limits and facts.
 Load one: open the file under `references/` next to this SKILL.md when the skill is installed; over MCP call `skill_get` with `skill_id` `models` and `reference` set to a file name from the list above.

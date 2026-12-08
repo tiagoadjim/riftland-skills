@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "editing-and-changes", version acf1ebe9037f, checksum 6c4ef8d4. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "editing-and-changes", version 6d9b47adcb8a, checksum 9d6c8700. Do not edit. -->
 
 # Editing and changing a result
 
@@ -19,7 +19,7 @@ Applies to: image, video.
 5. Know what `change_of` cannot do: it works on images only (a video cannot be changed this way), it cannot be combined with `character_id` because the character is already in the image, and it needs the director (not mode raw). Without the director, call `generate_image` with the source in `reference_images` and the edit as the prompt.
 6. Some GPT Image models can edit only a zone: give `mask_image` (white is the area to change) or `markup_image` on the first reference. Check the model's facts for the ones that take it.
    - Applies to the families: GPT Image.
-7. For plain photo jobs skip the prompt and use `edit_image`: erase an object, expand the canvas, replace the background, try garments on a person, restore an old photo, make a headshot, put a logo on a product, or turn a sketch into a finished image. For a clip, `edit_video` removes the background, erases an object, or adds sound effects.
+7. For plain photo jobs skip the prompt and use `edit_image`: erase an object, expand the canvas, replace the background, try garments on a person, restore an old photo, make a headshot, put a logo on a product, or turn a sketch into a finished image. For a clip, `edit_video` removes the background, erases an object, or adds sound effects. To change what a clip shows (an object, the style, the weather, a person's clothes), use `generate_video` with `edit_video` on a model whose `edit` is true (`models_explore` kind video): the prompt says only what changes, and the result is the whole clip, about as long, changed.
 8. Check what you wanted to keep. References and edits guide a model but do not guarantee pixel-for-pixel results, so compare the source and the new result side by side with media_view (it takes up to six files) before you accept it.
    - Why: The Seedream vendor says references guide but do not guarantee identity, and the Nano Banana vendor lists artifacts in complex blends and lighting changes as a weak point.
 9. Start over, with one fresh request that contains every change, when the edits have piled up artifacts, when the change is structural (a new pose, a new composition, another format), or when the model ignored the same instruction twice. If the look of the accepted result is right, pass it as a reference.

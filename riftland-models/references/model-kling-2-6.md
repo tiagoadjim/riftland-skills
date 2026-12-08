@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "kling-2.6", version acf1ebe9037f, checksum e848b0f3. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "kling-2.6", version 6d9b47adcb8a, checksum 5bfc6570. Do not edit. -->
 
 # Kling 2.6 Pro
 
@@ -70,6 +70,10 @@ From the vendor's own guide:
 - Aspect ratios: 16:9, 9:16, 1:1
 - Start frame: optional
 - End frame: yes
+- Reference inputs: none
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: optional (it can be switched off)
 - Camera move: sent as prompt text (there is no separate camera control)
 - Repeatable with a seed: no
@@ -77,9 +81,10 @@ From the vendor's own guide:
 - Recommended pick for: no mode today
 - An end frame needs a start frame: without one the request is refused (nothing is charged).
 - Riftland sends the exclusions itself (a negative prompt); a planned request sends its own list.
+- With a start and an end frame the clip has no sound, and is priced without it.
 
 ## In its family
 
 The simple, steady Kling with sound. Pick the dialogue-and-shots sibling for planned shots and the newest one for long, fast, tracked clips.
 
-Same family: Kling 3.0 Pro, Kling 4.0.
+Same family: Kling 3.0 Pro, Kling 4.0, Kling 4.0 Flash.

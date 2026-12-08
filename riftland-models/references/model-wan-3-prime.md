@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "wan-3-prime", version acf1ebe9037f, checksum f6958e38. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "wan-3-prime", version 6d9b47adcb8a, checksum 2003bfd4. Do not edit. -->
 
 # Wan 3.0 Prime
 
@@ -67,11 +67,15 @@ From the vendor's own guide:
 
 ## Facts
 
-- Durations: 5, 10, 15 s
+- Durations: 2–30 s
 - Resolutions: 480p, 720p, 1080p
 - Aspect ratios: 16:9, 9:16, 1:1, 4:3, 3:4
 - Start frame: optional
 - End frame: yes
+- Reference inputs: up to 10 images, 5 videos, 5 audio files (named @Image1, @Video1, @Audio1 in the prompt; not with a start or end frame)
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: optional (it can be switched off)
 - Camera move: not offered for this model (describe the move in the prompt)
 - Repeatable with a seed: yes
@@ -84,4 +88,4 @@ From the vendor's own guide:
 
 The newer Wan, with sound. Pick the earlier sibling for a simple silent clip.
 
-Same family: Wan 2.6.
+Same family: Wan 2.6, HappyWan, HappyWan Prime.

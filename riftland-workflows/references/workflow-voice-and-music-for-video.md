@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "voice-and-music-for-video", version acf1ebe9037f, checksum 473fb8a8. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "voice-and-music-for-video", version 6d9b47adcb8a, checksum 473fb8a8. Do not edit. -->
 
 # Voice-over and music for a video
 

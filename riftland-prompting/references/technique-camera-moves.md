@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "camera-moves", version acf1ebe9037f, checksum 08e193ad. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "camera-moves", version 6d9b47adcb8a, checksum 08e193ad. Do not edit. -->
 
 # Camera movement vocabulary
 

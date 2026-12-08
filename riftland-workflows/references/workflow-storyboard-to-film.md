@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: workflow "storyboard-to-film", version acf1ebe9037f, checksum c146d636. Do not edit. -->
+<!-- generated from Riftland's knowledge base: workflow "storyboard-to-film", version 6d9b47adcb8a, checksum c146d636. Do not edit. -->
 
 # Storyboard to film with Riftland Cine
 

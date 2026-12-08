@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "flux-video", version acf1ebe9037f, checksum 4113fb47. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "flux-video", version 6d9b47adcb8a, checksum 4113fb47. Do not edit. -->
 
 # Black Forest Labs FLUX Video
 

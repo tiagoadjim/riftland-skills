@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "kling", version acf1ebe9037f, checksum 0ade7b50. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "kling", version 6d9b47adcb8a, checksum 0ade7b50. Do not edit. -->
 
 # Kuaishou Kling (Kling 3.0 Pro)
 

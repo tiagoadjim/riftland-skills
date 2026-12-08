@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "consistency", version acf1ebe9037f, checksum 2d97f0aa. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "consistency", version 6d9b47adcb8a, checksum 2d97f0aa. Do not edit. -->
 
 # Keeping a character, a product or a brand the same
 

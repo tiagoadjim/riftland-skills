@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "image-prompting", version acf1ebe9037f, checksum 1e87b775. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "image-prompting", version 6d9b47adcb8a, checksum 1e87b775. Do not edit. -->
 
 # Prompting an image
 

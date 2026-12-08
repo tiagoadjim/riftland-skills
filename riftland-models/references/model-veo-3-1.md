@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "veo-3.1", version acf1ebe9037f, checksum 063c8d7e. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "veo-3.1", version 6d9b47adcb8a, checksum 7f6b3ba8. Do not edit. -->
 
 # Veo 3.1
 
@@ -76,6 +76,10 @@ From the vendor's own guide:
 - Aspect ratios: 16:9, 9:16
 - Start frame: optional
 - End frame: yes
+- Reference inputs: up to 3 images (named @Image1 in the prompt; not with a start or end frame)
+- Extend a clip: no
+- Edit a clip by prompt: no
+- 480p draft finished at 1080p: no
 - Sound: optional (it can be switched off)
 - Camera move: not offered for this model (describe the move in the prompt)
 - Repeatable with a seed: yes
@@ -83,6 +87,7 @@ From the vendor's own guide:
 - Recommended pick for: no mode today
 - An end frame needs a start frame: without one the request is refused (nothing is charged).
 - Riftland sends the exclusions itself (a negative prompt); a planned request sends its own list.
+- With reference images the clip is 8 s whatever the duration asked, and it is charged as 8 s.
 
 ## In its family
 

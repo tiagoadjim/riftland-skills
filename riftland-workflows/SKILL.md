@@ -37,9 +37,9 @@ Call `guide` with `topic` `workflow:<id>` (or `for` set to what the user wants),
 9. Deliver the final links and one summary line: what was made, the credits of the whole chain and the balance.
 
 ## Limits: what Riftland cannot chain today
-- No tool extends a clip or exports its last frame as an image, so a longer video starts each clip from a still keyframe (only Riftland Cine continues from a previous take).
+- `generate_video` extends a clip only on a model whose `extend` is true (`extend_video`, with `duration` the seconds to add: one file, the clip followed by the new seconds), and only from its end. No tool exports a clip's last frame as an image, so a longer video that must pass through pictures the user chooses starts each clip from a still keyframe (only Riftland Cine continues from a previous take).
 - No tool puts a clip and a voice-over or a music file into one video; the recipe for voice and music says the honest paths.
-- No tool joins clips in one call, outside Cine.
+- No tool joins separate clips in one call, outside Cine (an extension joins only its own clip).
 - Nothing checks that a face or a product stays the same across steps: compare with `media_view`.
 - Studios do not hand results to each other: you carry the ids, and each studio keeps its own price rule.
 - A chain is not one transaction: if step 3 fails, steps 1 and 2 are already charged; only the failed job is refunded.
@@ -53,7 +53,7 @@ Nothing here changes them: the Riftland essentials at the end of this skill appl
 - Questions: ask only what you can't infer, at most 4, as labeled options, and skip what the conversation already answers. Default the rest and say your defaults in one line.
 - Riftland results: reuse them by id (`ast_…`, or the job id `job_…` / `job_…#2`) in any file field, and look at them with `media_view` (image, video frames, audio waveform). Never download a result to look at it or to upload it again.
 - User files: pass public https file URLs as they are. Attached in Claude: `media_upload` (`filename`), then run its `curl` on `/mnt/user-data/uploads/<name>` in your sandbox. With a shell, the same on the local file. No sandbox, no network or a failed PUT: `media_upload_widget` (the user drops the files in the chat and you get the ids in their next message); in clients without MCP Apps, the `browser_upload_url` of `media_upload`.
-- Words: for an image or a video, pass the user's own words to `plan` / `create` (skill `create`): Riftland's director writes the prompt and picks the model. In the studios Riftland runs no LLM over MCP: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
+- Words: for an image or a video you write the prompt and pick the model from the shortlist (`models_explore` `list`), then call `generate_image` / `generate_video` (skill `create`): the prompt reaches the model as you wrote it. In the studios Riftland runs no LLM over MCP either: scripts, ad copy and brand texts come from you, in the tool's fields (`script`, `copy`, `concepts`, `manual`). The user pays only for the media.
 - Spending, images and videos (`create`, `generate_image`, `generate_video`): always send a `max_credits` the user agreed to in this conversation; a price above it spends nothing. No `quote` needed.
 - Spending, studios and every other paid tool: `quote` with the same tool and arguments before running it, and tell the user the credits. Get a yes above 100 credits unless they already approved that spend. Not enough credits: don't run it; share the buy link and offer a cheaper option.
 - Waiting: `jobs_wait` with every job id (`timeout_seconds` up to 55). Call it again while any job is queued or running, with a short progress note every few calls. If you can't keep waiting, share the `appUrl` and resume later with `jobs_get`.

@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "troubleshooting", version acf1ebe9037f, checksum b5e7e739. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "troubleshooting", version 6d9b47adcb8a, checksum 372b5c39. Do not edit. -->
 
 # Troubleshooting: what went wrong and what to change
 
@@ -18,7 +18,7 @@ Applies to: image, video.
    - Why: Likely cause: several changes in one request, or no preserve list.
 5. The video morphs, or the camera drifts: keep one action and one camera move in the shot, choose the move by `camera_move` or use `static`, write pace words such as slowly and steadily, shorten the duration, and start from a clear first frame. Check where it goes wrong with media_view.
    - Why: Likely cause: too many actions or moves, fast or complex motion, or a clip longer than the model holds steady.
-6. Subtitles, on-screen text or a watermark appear: add plain text constraints such as keep it subtitle-free, no on-screen text, do not generate a watermark. To remove a logo or an object that is already there, use `edit_video` with the action erase (it works on the first seconds of the clip).
+6. Subtitles, on-screen text or a watermark appear: add plain text constraints such as keep it subtitle-free, no on-screen text, do not generate a watermark. To remove a logo or an object that is already there, use `edit_video` with the action erase (it works on the first seconds of the clip), or, for the whole clip, `generate_video` with `edit_video` on a model whose `edit` is true and a prompt that names what to remove.
    - Why: Likely cause: the model adds text on its own. Riftland's standard negative list also names watermark and text artifacts on the models that take a negative.
 7. The audio does not match: check that the model makes sound and that `audio` is on; quote each line with its speaker; make the speaker visible for lip sync or cue a voiceover; say no dialogue where there should be none. Or make the audio apart with `generate_audio` and use `talking_avatar` for a speaking portrait.
    - Why: Likely cause: a model without sound or with `audio` off, a line with no speaker, or an off-screen speaker with no voiceover cue.

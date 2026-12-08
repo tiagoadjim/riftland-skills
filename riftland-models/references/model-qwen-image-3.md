@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model "qwen-image-3", version acf1ebe9037f, checksum 1d527676. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model "qwen-image-3", version 6d9b47adcb8a, checksum 56cb1e2e. Do not edit. -->
 
 # Qwen Image 3
 
@@ -71,7 +71,7 @@ From the vendor's own guide:
 
 - Reference images: up to 3
 - Can change an existing image: yes
-- Aspect ratios: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9
+- Aspect ratios: 1:1, 4:5, 16:9, 9:16, 4:3, 3:4, 21:9
 - Speed: normal
 - Repeatable with a seed: yes
 - Director tags (provisional): portrait, typography, edit

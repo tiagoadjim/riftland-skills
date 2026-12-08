@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: technique "video-prompting", version acf1ebe9037f, checksum dd41b820. Do not edit. -->
+<!-- generated from Riftland's knowledge base: technique "video-prompting", version 6d9b47adcb8a, checksum dd41b820. Do not edit. -->
 
 # Prompting a video
 

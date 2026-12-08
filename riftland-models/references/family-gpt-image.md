@@ -1,4 +1,4 @@
-<!-- generated from Riftland's knowledge base: model family "gpt-image", version acf1ebe9037f, checksum 62309390. Do not edit. -->
+<!-- generated from Riftland's knowledge base: model family "gpt-image", version 6d9b47adcb8a, checksum 62309390. Do not edit. -->
 
 # GPT Image
 
